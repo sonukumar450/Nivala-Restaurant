@@ -362,7 +362,7 @@ body {
     grid-template-columns: repeat(20, 1fr);
     gap: 20px;
 }
-
+ 
 
 /* ==============================
    8. FIRST ROW - SUMMARY CARDS
@@ -381,6 +381,8 @@ body {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    position: relative;
+    overflow: hidden;
 }
 
 .content1 > i,
@@ -412,6 +414,15 @@ body {
 .content4 h2 {
     font-size: 17px;
     color: #252540;
+}
+.right-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 65px !important;
+    opacity: 0.12;
+    pointer-events: none;
 }
 
 

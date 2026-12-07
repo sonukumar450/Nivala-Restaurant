@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nivala - Admin Order</title>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    
+
     <!-- CSS File -->
     <link rel="stylesheet" href="order.css">
 </head>
+
 <body>
-     <div class="container">
+    <div class="container">
 
         <!-- LEFT SIDEBAR -->
         <aside class="sidebar">
@@ -33,47 +35,47 @@
 
                 <li>
                     <i class="fa-solid fa-house"></i>
-                     <a href="Dashboard.html">Dashboard</a> 
+                    <a href="Dashboard.html">Dashboard</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-table"></i>
-                    <a href="table.html">Tables</a> 
+                    <a href="table.html">Tables</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-book-open"></i>
-                    <a href="menu.html">Menu</a> 
+                    <a href="menu.html">Menu</a>
                 </li>
 
                 <li class="active">
                     <i class="fa-solid fa-receipt"></i>
-                    <a href="order.html">Orders</a> 
+                    <a href="order.html">Orders</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-fire-burner"></i>
-                     <a href="kitchen.html">Kitchen</a> 
+                    <a href="kitchen.html">Kitchen</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-box"></i>
-                     <a href="inventory.html">Inventory</a> 
+                    <a href="inventory.html">Inventory</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-users"></i>
-                    <a href="staff.html">Staff</a> 
+                    <a href="staff.html">Staff</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-user-group"></i>
-                    <a href="customers.html">Customers</a> 
+                    <a href="customers.html">Customers</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-chart-line"></i>
-                    <a href="reports.html">Reports</a> 
+                    <a href="reports.html">Reports</a>
                 </li>
 
                 <li>
@@ -104,9 +106,9 @@
                 <!-- Welcome Section -->
                 <div class="welcome">
 
-                    <h1>Orders</h1>
+                    <h1>Orders Management</h1>
 
-                    <p>Welcome back, Orders 👋</p>
+                    <p>Manage and Track all restaurant orders 👋</p>
 
                 </div>
 
@@ -176,5 +178,418 @@
                 </div>
 
             </nav>
+
+            <section class="dashboard-content">
+                <div class="content1">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <h2>Total Orders</h2>
+
+                    <i class="fa-solid fa-chart-simple right-icon"></i>
+
+                </div>
+
+
+                <div class="content2">
+
+                    <i class="fa-solid fa-clock"></i>
+                    <h2>Pending Orders</h2>
+
+                    <i class="fa-solid fa-hourglass-half right-icon"></i>
+
+                </div>
+
+
+                <div class="content3">
+
+                    <i class="fa-solid fa-hourglass-half"></i>
+                    <h2>Preparing Orders</h2>
+
+                    <i class="fa-solid fa-spinner right-icon"></i>
+
+                </div>
+
+
+                <div class="content4">
+
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h2>Completed Orders</h2>
+
+                    <i class="fa-solid fa-award right-icon"></i>
+
+                </div>
+
+
+                <!-- ==============================
+                     MENU FILTER NAVIGATION
+                =============================== -->
+
+                <div class="nav2-right">
+
+                    <!-- Search Input -->
+                    <input type="text" id="search" class="search" placeholder="Search order ID or customer...">
+
+                    <!-- Categories Dropdown -->
+                    <select name="categories" id="categories" class="categories">
+                        <option value="all">All Orders</option>
+                        <option value="paneer">Paneer</option>
+                        <option value="pizza">Pizza</option>
+                        <option value="burger">Burger</option>
+                        <option value="beverages">Beverages</option>
+                    </select>
+
+                    <!-- Order Status Buttons -->
+                    <button class="active">
+                        <i class="fa-solid fa-table-cells"></i>
+                        All Orders
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-clock"></i>
+                        Pending
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-fire-burner"></i>
+                        Preparing
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-bell-concierge"></i>
+                        Ready
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Completed
+                    </button>
+
+                    <!-- Date Filter -->
+                    <div class="date-filter">
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        <select name="today" id="today" class="today">
+                            <option value="today">Today</option>
+                            <option value="weekly">Weekly</option>
+                            <option value="monthly">Monthly</option>
+                            <option value="yearly">Yearly</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+
+                <div class="content5">
+
+                    <!-- Heading -->
+                    <div class="item">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                        <h2>Orders List</h2>
+
+                        <span class="order-count">
+                            Showing 1–5 of 248 orders
+                        </span>
+                    </div>
+
+                    <hr>
+
+                    <!-- Orders Table -->
+                    <div class="table-container">
+
+                        <table class="table">
+
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Items</th>
+                                    <th>Table</th>
+                                    <th>Amount</th>
+                                    <th>Payment</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <!-- Order 1 -->
+                                <tr>
+                                    <td>1</td>
+
+                                    <td class="order-id">
+                                        #ORD101
+                                    </td>
+
+                                    <td class="customer">
+                                        <span class="avatar">R</span>
+                                        Rahul Kumar
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        3 Items
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-chair"></i>
+                                        T01
+                                    </td>
+
+                                    <td>₹650</td>
+
+                                    <td class="paid">
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        Paid
+                                    </td>
+
+                                    <td>
+                                        <span class="pending">
+                                            <i class="fa-solid fa-clock"></i>
+                                            Pending
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+
+                                <!-- Order 2 -->
+                                <tr>
+                                    <td>2</td>
+
+                                    <td class="order-id">
+                                        #ORD102
+                                    </td>
+
+                                    <td class="customer">
+                                        <span class="avatar">A</span>
+                                        Amit Sharma
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        2 Items
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-chair"></i>
+                                        T02
+                                    </td>
+
+                                    <td>₹450</td>
+
+                                    <td class="paid">
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        Paid
+                                    </td>
+
+                                    <td>
+                                        <span class="preparing">
+                                            <i class="fa-solid fa-fire-burner"></i>
+                                            Preparing
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+
+                                <!-- Order 3 -->
+                                <tr>
+                                    <td>3</td>
+
+                                    <td class="order-id">
+                                        #ORD103
+                                    </td>
+
+                                    <td class="customer">
+                                        <span class="avatar">P</span>
+                                        Priya Singh
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        4 Items
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-chair"></i>
+                                        T03
+                                    </td>
+
+                                    <td>₹850</td>
+
+                                    <td class="cod">
+                                        <i class="fa-solid fa-wallet"></i>
+                                        COD
+                                    </td>
+
+                                    <td>
+                                        <span class="completed">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                            Completed
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+
+                                <!-- Order 4 -->
+                                <tr>
+                                    <td>4</td>
+
+                                    <td class="order-id">
+                                        #ORD104
+                                    </td>
+
+                                    <td class="customer">
+                                        <span class="avatar">R</span>
+                                        Rohit Verma
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        2 Items
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-chair"></i>
+                                        T04
+                                    </td>
+
+                                    <td>₹300</td>
+
+                                    <td class="paid">
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        Paid
+                                    </td>
+
+                                    <td>
+                                        <span class="ready">
+                                            <i class="fa-solid fa-bell-concierge"></i>
+                                            Ready
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+
+                                <!-- Order 5 -->
+                                <tr>
+                                    <td>5</td>
+
+                                    <td class="order-id">
+                                        #ORD105
+                                    </td>
+
+                                    <td class="customer">
+                                        <span class="avatar">S</span>
+                                        Sonu Kumar
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        3 Items
+                                    </td>
+
+                                    <td>
+                                        <i class="fa-solid fa-chair"></i>
+                                        T05
+                                    </td>
+
+                                    <td>₹720</td>
+
+                                    <td class="paid">
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        Paid
+                                    </td>
+
+                                    <td>
+                                        <span class="completed">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                            Completed
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+
+            </section>
 </body>
+
 </html>

@@ -645,3 +645,693 @@ body {
         width: 160px;
     }
 }
+
+
+/* ==============================
+   7. DASHBOARD MAIN GRID
+================================= */
+
+.dashboard-content {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    gap: 20px;
+}
+
+
+/* ==============================
+   8. FIRST ROW - SUMMARY CARDS
+================================= */
+
+.content1,
+.content2,
+.content3,
+.content4 {
+    grid-column: span 5;
+    min-height: 160px;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.content1 > i,
+.content2 > i,
+.content3 > i,
+.content4 > i {
+    font-size: 28px;
+}
+
+.content1 > i {
+    color: #7047e8;
+}
+
+.content2 > i {
+    color: #2474e8;
+}
+
+.content3 > i {
+    color: #159447;
+}
+
+.content4 > i {
+    color: #ed831c;
+}
+
+.content1 h2,
+.content2 h2,
+.content3 h2,
+.content4 h2 {
+    font-size: 17px;
+    color: #252540;
+}
+.content1,
+.content2,
+.content3,
+.content4 {
+    position: relative;
+    overflow: hidden;
+}
+
+.right-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 65px !important;
+    opacity: 0.12;
+}
+
+/* NAVIGATION FILTER SECTION */
+
+.nav2-right {
+    grid-column: 1 / -1;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+
+    margin: 0 0 2px;
+    padding: 14px 18px;
+
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+
+    overflow-x: auto;
+}
+
+
+/* SEARCH INPUT */
+
+.search {
+    width: 270px;
+    min-width: 180px;
+    height: 42px;
+    padding: 0 15px;
+
+    background: white;
+    border: 1px solid #e3e3ed;
+    border-radius: 8px;
+
+    outline: none;
+    font-size: 15px;
+    color: #252540;
+
+    flex-shrink: 1;
+}
+
+.search:focus {
+    border-color: #7047e8;
+    box-shadow: 0 0 5px rgba(112, 71, 232, 0.15);
+}
+
+.search::placeholder {
+    color: #9999a8;
+}
+
+
+/* CATEGORIES DROPDOWN */
+
+.categories {
+    width: 170px;
+    min-width: 130px;
+    height: 42px;
+    padding: 0 12px;
+
+    background: white;
+    border: 1px solid #e3e3ed;
+    border-radius: 8px;
+
+    outline: none;
+    font-size: 14px;
+    color: #55556b;
+
+    cursor: pointer;
+    flex-shrink: 1;
+}
+
+.categories:focus {
+    border-color: #7047e8;
+}
+
+
+/* FILTER BUTTONS */
+
+.nav2-right button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 42px;
+    padding: 10px 13px;
+
+    white-space: nowrap;
+    flex-shrink: 0;
+
+    border: 1px solid #e7e3f3;
+    border-radius: 8px;
+
+    background: white;
+    color: #55556b;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav2-right button i {
+    font-size: 15px;
+}
+
+
+/* HOVER EFFECT */
+
+.nav2-right button:hover {
+    background: #f3efff;
+    border-color: #d8cdfb;
+    color: #7047e8;
+    transform: translateY(-2px);
+}
+
+
+/* ACTIVE BUTTON */
+
+.nav2-right button.active {
+    background: #7047e8;
+    border-color: #7047e8;
+    color: white;
+}
+
+.nav2-right button.active:hover {
+    background: #5732c5;
+    border-color: #5732c5;
+    color: white;
+}
+
+
+/* DATE FILTER */
+
+.date-filter {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 10px 13px;
+
+    background: white;
+    border: 1px solid #e3e3ed;
+    border-radius: 8px;
+
+    flex-shrink: 0;
+}
+
+.date-filter i {
+    font-size: 17px;
+    color: #7047e8;
+}
+
+.today {
+    border: none;
+    outline: none;
+
+    background: transparent;
+    color: #252540;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .nav2-right {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .search {
+        width: 200px;
+    }
+
+    .categories {
+        width: 140px;
+    }
+
+    .nav2-right button {
+        padding: 10px;
+        font-size: 12px;
+    }
+}
+
+
+
+/* =================================
+   ORDERS LIST CONTAINER
+================================= */
+
+.content5 {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 350px;
+    height: auto;
+
+    background: white;
+    border-radius: 14px;
+    padding: 22px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =================================
+   HEADING
+================================= */
+
+.content5 .item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.content5 .item i {
+    font-size: 23px;
+    color: #7047e8;
+}
+
+.content5 .item h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #252540;
+    margin: 0;
+}
+
+
+/* =================================
+   HORIZONTAL LINE
+================================= */
+
+.content5 hr {
+    border: none;
+    height: 1px;
+    background: #eeeef4;
+    margin-bottom: 22px;
+}
+
+
+/* =================================
+   TABLE CONTAINER
+================================= */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* =================================
+   TABLE
+================================= */
+
+.content5 .table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+
+/* =================================
+   TABLE HEADER
+================================= */
+
+.content5 .table thead {
+    background: #f3efff;
+}
+
+.content5 .table th {
+    padding: 17px 14px;
+
+    font-size: 13px;
+    font-weight: 600;
+    color: #252540;
+
+    border-bottom: 1px solid #eeeef4;
+}
+
+
+/* =================================
+   TABLE BODY
+================================= */
+
+.content5 .table td {
+    padding: 18px 14px;
+
+    font-size: 13px;
+    color: #55556b;
+
+    border-bottom: 1px solid #eeeef4;
+    vertical-align: middle;
+}
+
+
+/* FIRST COLUMN */
+
+.content5 .table th:first-child,
+.content5 .table td:first-child {
+    width: 45px;
+    color: #88889b;
+}
+
+
+/* ORDER ID */
+
+.content5 .table td:nth-child(2) {
+    color: #7047e8;
+    font-weight: 600;
+}
+
+
+/* CUSTOMER NAME */
+
+.content5 .table td:nth-child(3) {
+    color: #252540;
+    font-weight: 600;
+}
+
+
+/* =================================
+   ROW HOVER
+================================= */
+
+.content5 .table tbody tr {
+    transition: 0.3s;
+}
+
+.content5 .table tbody tr:hover {
+    background: #faf9ff;
+}
+
+
+/* =================================
+   STATUS BADGES
+================================= */
+
+.pending,
+.preparing,
+.ready,
+.completed {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* PENDING */
+
+.pending {
+    background: #fff4df;
+    color: #e89a19;
+}
+
+
+/* PREPARING */
+
+.preparing {
+    background: #eaf2ff;
+    color: #2474e8;
+}
+
+
+/* READY */
+
+.ready {
+    background: #f1eaff;
+    color: #7047e8;
+}
+
+
+/* COMPLETED */
+
+.completed {
+    background: #e7f8ef;
+    color: #159447;
+}
+
+
+/* =================================
+   ACTION BUTTONS
+================================= */
+
+.edit-btn,
+.delete-btn {
+    width: 37px;
+    height: 37px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 9px;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+    margin-right: 5px;
+}
+
+
+/* EDIT BUTTON */
+
+.edit-btn {
+    background: #f0ebff;
+    color: #7047e8;
+}
+
+.edit-btn:hover {
+    background: #7047e8;
+    color: white;
+}
+
+
+/* DELETE BUTTON */
+
+.delete-btn {
+    background: #fff0f0;
+    color: #e04444;
+}
+
+.delete-btn:hover {
+    background: #e04444;
+    color: white;
+}
+
+
+/* BUTTON ICONS */
+
+.edit-btn i,
+.delete-btn i {
+    font-size: 14px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .content5 {
+        padding: 16px;
+    }
+
+    .content5 .item h2 {
+        font-size: 18px;
+    }
+
+    .content5 .table th,
+    .content5 .table td {
+        padding: 14px 10px;
+        font-size: 12px;
+    }
+
+    .edit-btn,
+    .delete-btn {
+        width: 32px;
+        height: 32px;
+    }
+
+}
+/* MAKE ORDERS TABLE FULL WIDTH */
+
+.content5 {
+    width: 100%;
+}
+
+.content5 .table-container {
+    width: 100%;
+    display: block;
+}
+
+.content5 .table {
+    width: 100% !important;
+    min-width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+/* Equal and balanced column spacing */
+
+.content5 .table th,
+.content5 .table td {
+    padding: 18px 14px;
+    text-align: left;
+}
+
+/* Table header full width */
+
+.content5 .table thead {
+    width: 100%;
+}
+
+.content5 .table th {
+    background: #f3efff;
+}
+
+/* Action column */
+
+.content5 .table th:last-child,
+.content5 .table td:last-child {
+    text-align: center;
+}
+/* ORDER COUNT */
+
+.order-count {
+    margin-left: auto;
+    font-size: 12px;
+    color: #88889b;
+}
+
+
+/* CUSTOMER AVATAR */
+
+.customer {
+    white-space: nowrap;
+    font-weight: 600;
+    color: #252540;
+}
+
+.avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 28px;
+
+    margin-right: 7px;
+
+    border-radius: 50%;
+    background: #f0ebff;
+    color: #7047e8;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ORDER ID */
+
+.order-id {
+    color: #7047e8 !important;
+    font-weight: 600;
+}
+
+
+/* PAYMENT */
+
+.paid {
+    color: #159447 !important;
+}
+
+.cod {
+    color: #2474e8 !important;
+}
+
+
+/* STATUS ICONS */
+
+.pending i,
+.preparing i,
+.ready i,
+.completed i {
+    margin-right: 4px;
+}
+
+
+/* ACTION BUTTONS */
+
+.view-btn,
+.edit-btn,
+.delete-btn {
+    width: 34px;
+    height: 34px;
+
+    border: none;
+    border-radius: 8px;
+
+    margin-right: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-btn {
+    background: #eaf2ff;
+    color: #2474e8;
+}
+
+.view-btn:hover {
+    background: #2474e8;
+    color: white;
+}
+
+  
