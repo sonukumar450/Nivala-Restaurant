@@ -1,0 +1,646 @@
+
+/* ==============================
+   1. GLOBAL CSS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f5fa;
+    color: #252540;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* ==============================
+   2. LEFT SIDEBAR
+================================= */
+
+.sidebar {
+    width: 258px;
+    height: 100vh;
+    background: #17172e;
+    color: white;
+    padding: 25px 18px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 5px 10px 35px;
+}
+
+.logo i {
+    font-size: 30px;
+    color: #ff914d;
+}
+
+.logo h2 {
+    font-size: 25px;
+    color: #ff914d;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    font-size: 12px;
+    color: #b5b5c9;
+}
+
+/* SIDEBAR MENU */
+
+.menu {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.menu li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 15px;
+    margin-bottom: 7px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #b9b9cc;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.menu li i {
+    font-size: 17px;
+    width: 20px;
+    text-align: center;
+}
+
+.menu li:hover {
+    background: #29294b;
+    color: white;
+}
+
+/* ACTIVE MENU */
+
+.menu li.active {
+    background: #7047e8;
+    color: white;
+}
+
+/* LOGOUT */
+
+.logout {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 15px;
+    margin-top: auto;
+    color: #ff7777;
+    cursor: pointer;
+    border-top: 1px solid #35354e;
+}
+
+.logout:hover {
+    background: #29294b;
+    border-radius: 8px;
+}
+
+
+/* ==============================
+   3. MAIN CONTENT
+================================= */
+
+.main-content {
+    width: calc(100% - 258px);
+    margin-left: 258px;
+    min-height: 100vh;
+}
+
+
+/* ==============================
+   4. TOP NAVBAR
+================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 100px;
+    background: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 35px;
+    border-bottom: 1px solid #eeeeee;
+
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+/* WELCOME SECTION */
+
+.welcome h1 {
+    font-size: 25px;
+    color: #20203b;
+    margin-bottom: 7px;
+}
+
+.welcome p {
+    font-size: 13px;
+    color: #88889b;
+}
+
+/* NAV RIGHT */
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* SEARCH BOX */
+
+.nav-right input {
+    width: 230px;
+    padding: 12px 15px;
+    border: 1px solid #e3e3ed;
+    border-radius: 8px;
+    outline: none;
+    background: #f8f8fc;
+    font-size: 13px;
+}
+
+.nav-right input:focus {
+    border-color: #7047e8;
+    background: white;
+}
+
+/* NOTIFICATION ICON */
+
+.nav-right > .fa-bell {
+    font-size: 21px;
+    color: #55556b;
+    cursor: pointer;
+}
+
+.nav-right > .fa-bell:hover {
+    color: #7047e8;
+}
+
+
+/* ==============================
+   5. ADMIN PROFILE
+================================= */
+
+.admin-profile {
+    position: relative;
+}
+
+/* PROFILE BUTTON */
+
+.profile-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    list-style: none;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.profile-btn::-webkit-details-marker {
+    display: none;
+}
+
+.profile-btn::marker {
+    content: "";
+}
+
+/* USER ICON */
+
+.profile-btn > .fa-user {
+    width: 40px;
+    height: 40px;
+    background: #eee9ff;
+    color: #7047e8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+/* PROFILE TEXT */
+
+.profile-btn h4 {
+    font-size: 14px;
+    color: #292943;
+    margin-bottom: 4px;
+}
+
+.profile-btn span {
+    font-size: 11px;
+    color: #9999a8;
+}
+
+/* DOWN ARROW */
+
+.profile-btn .arrow {
+    font-size: 12px;
+    color: #77778b;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.profile-btn:hover {
+    background: #f7f5ff;
+}
+
+/* ARROW ROTATION */
+
+.admin-profile details[open] .arrow {
+    transform: rotate(180deg);
+}
+.menu li a {
+    text-decoration: none;
+    color: #c5c5dc;
+    font-size: 16px;
+    display: block;
+    width: 100%;
+}
+
+/* Hover */
+.menu li:hover a {
+    color: white;
+}
+
+/* Active menu */
+.menu li.active a {
+    color: white;
+}
+
+/* ==============================
+   6. PROFILE DROPDOWN
+================================= */
+
+.profile-dropdown {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 220px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+    z-index: 1000;
+    display: none;
+}
+
+/* SHOW DROPDOWN */
+
+.admin-profile details[open] .profile-dropdown {
+    display: block;
+}
+
+/* DROPDOWN LINKS */
+
+.profile-dropdown a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    text-decoration: none;
+    color: #55556b;
+    font-size: 13px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.profile-dropdown a i {
+    width: 17px;
+    text-align: center;
+}
+
+.profile-dropdown a:hover {
+    background: #f0edff;
+    color: #7047e8;
+}
+
+/* DROPDOWN DIVIDER */
+
+.profile-dropdown hr {
+    border: none;
+    border-top: 1px solid #eeeeee;
+    margin: 7px 0;
+}
+
+
+/* ==============================
+   7. DASHBOARD MAIN GRID
+================================= */
+
+.dashboard-content {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    gap: 20px;
+}
+
+
+/* ==============================
+   8. FIRST ROW - SUMMARY CARDS
+================================= */
+
+.content1,
+.content2,
+.content3,
+.content4 {
+    grid-column: span 5;
+    min-height: 160px;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.content1 > i,
+.content2 > i,
+.content3 > i,
+.content4 > i {
+    font-size: 28px;
+}
+
+.content1 > i {
+    color: #7047e8;
+}
+
+.content2 > i {
+    color: #2474e8;
+}
+
+.content3 > i {
+    color: #159447;
+}
+
+.content4 > i {
+    color: #ed831c;
+}
+
+.content1 h2,
+.content2 h2,
+.content3 h2,
+.content4 h2 {
+    font-size: 17px;
+    color: #252540;
+}
+
+
+/* ==============================
+   9. TABLE MANAGEMENT
+================================= */
+
+.content5 {
+    grid-column: span 12;
+    min-height: 350px;
+    height: auto;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.content5 > h2 {
+    font-size: 20px;
+    color: #20203b;
+    margin-bottom: 20px;
+}
+
+.content5 > h2 i {
+    color: #7047e8;
+    margin-right: 8px;
+}
+
+/* TABLE CONTAINER */
+
+.table-container {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+}
+
+/* INDIVIDUAL TABLE CARD */
+
+.table-card {
+    min-height: 125px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    text-align: center;
+    padding: 10px 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid #eee9ff;
+}
+
+.table-card h3 {
+    font-size: 15px;
+    color: #20203b;
+}
+
+.table-card > i {
+    font-size: 25px;
+}
+
+.table-card h4 {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* QR ICON */
+
+.table-card .qr-icon {
+    color: #7047e8;
+    font-size: 25px;
+}
+
+/* AVAILABLE TABLE */
+
+.table-card.available {
+    background: #f3f0ff;
+    border-color: #e3dafe;
+}
+
+.table-card.available h4 {
+    color: #7047e8;
+}
+
+/* OCCUPIED TABLE */
+
+.table-card.occupied {
+    background: #fff0ed;
+    border-color: #ffddd3;
+}
+
+.table-card.occupied h4 {
+    color: #e56b45;
+}
+
+/* RESERVED TABLE */
+
+.table-card.reserved {
+    background: #fff7e9;
+    border-color: #f5e5c6;
+}
+
+.table-card.reserved h4 {
+    color: #c58a28;
+}
+
+/* QR BUTTON */
+
+.qr-btn {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    background: #7047e8;
+    color: white;
+    cursor: pointer;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.qr-btn i {
+    margin-right: 4px;
+}
+
+.qr-btn:hover {
+    background: #5732c5;
+}
+
+/* TABLE HOVER */
+
+.table-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(112, 71, 232, 0.12);
+}
+
+
+/* ==============================
+   10. SALES PERFORMANCE
+================================= */
+
+.content6 {
+    grid-column: span 8;
+    min-height: 350px;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.content6 h2 {
+    font-size: 20px;
+    color: #20203b;
+}
+
+.content6 h2 i {
+    color: #7047e8;
+    margin-right: 8px;
+}
+
+
+/* ==============================
+   11. THIRD ROW - RECENT ORDERS
+================================= */
+
+.content7 {
+    grid-column: span 12;
+    min-height: 350px;
+    height: auto;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.content7 h2 {
+    font-size: 20px;
+    color: #20203b;
+}
+
+.content7 h2 i {
+    color: #7047e8;
+    margin-right: 8px;
+}
+
+
+/* ==============================
+   12. TOP SELLING DISHES
+================================= */
+
+.content8 {
+    grid-column: span 8;
+    min-height: 350px;
+    height: auto;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.content8 h2 {
+    font-size: 20px;
+    color: #20203b;
+}
+
+.content8 h2 i {
+    color: #7047e8;
+    margin-right: 8px;
+}
+
+
+/* ==============================
+   13. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1100px) {
+
+    .table-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-right {
+        gap: 12px;
+    }
+
+    .nav-right input {
+        width: 160px;
+    }
+}

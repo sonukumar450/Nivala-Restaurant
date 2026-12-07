@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nivala - Restaurant Dashboard</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="../css/Dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+
+            <!-- Logo -->
+            <div class="logo">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <div>
+                    <h2>Nivala</h2>
+                    <span>Restaurant</span>
+                </div>
+
+            </div>
+
+            <!-- Sidebar Menu -->
+            <ul class="menu">
+
+                <li class="active">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="Dashboard.html">Dashboard</a> 
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-table"></i>
+                    <a href="table.html">Tables</a> 
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-book-open"></i>
+                    <a href="menu.html">Menu</a> 
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-receipt"></i>
+                    <a href="order.html">Orders</a> 
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-fire-burner"></i>
+                     <a href="kitchen.html">Kitchen</a> 
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-box"></i>
+                     <a href="inventory.html">Inventory</a> 
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-users"></i>
+                    <a href="staff.html">Staff</a> 
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-user-group"></i>
+                    <a href="customers.html">Customers</a> 
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-chart-line"></i>
+                    <a href="reports.html">Reports</a> 
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-gear"></i>
+                    <a href="#">Settings</a>
+                </li>
+
+            </ul>
+
+            <!-- Logout -->
+            <div class="logout">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </div>
+
+        </aside>
+
+
+        <!-- RIGHT MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP NAVBAR -->
+            <nav class="navbar">
+
+                <!-- Welcome Section -->
+                <div class="welcome">
+
+                    <h1>Dashboard</h1>
+
+                    <p>Welcome back, Admin 👋</p>
+
+                </div>
+
+                <!-- Navbar Right Section -->
+                <div class="nav-right">
+
+                    <!-- Search -->
+                    <input type="text" id="t1" placeholder="Search anything...">
+
+                    <!-- Notification -->
+                    <i class="fa-regular fa-bell"></i>
+
+                    <!-- Admin Profile Dropdown -->
+                    <div class="admin-profile">
+
+                        <details>
+
+                            <summary class="profile-btn">
+
+                                <i class="fa-solid fa-user"></i>
+
+                                <div>
+                                    <h4>Admin</h4>
+                                    <span>Restaurant Manager</span>
+                                </div>
+
+                                <i class="fa-solid fa-chevron-down arrow"></i>
+
+                            </summary>
+
+                            <!-- Dropdown Menu -->
+                            <div class="profile-dropdown">
+
+                                <a href="#">
+                                    <i class="fa-solid fa-user"></i>
+                                    My Profile
+                                </a>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-user-pen"></i>
+                                    Edit Profile
+                                </a>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-lock"></i>
+                                    Change Password
+                                </a>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-bell"></i>
+                                    Notifications
+                                </a>
+
+                                <hr>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    Logout
+                                </a>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+
+            <!-- DASHBOARD CONTENT -->
+            <section class="dashboard-content">
+
+
+                <!-- =========================
+                     FIRST ROW - SUMMARY CARDS
+                ========================== -->
+
+                <div class="content1">
+
+                    <i class="fa-solid fa-coins"></i>
+
+                    <h2>Today's Revenue</h2>
+
+                </div>
+
+
+                <div class="content2">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <h2>Total Orders</h2>
+
+                </div>
+
+
+                <div class="content3">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <h2>Guests Served</h2>
+
+                </div>
+
+
+                <div class="content4">
+
+                    <i class="fa-solid fa-bell-concierge"></i>
+
+                    <h2>Avg. Order Value</h2>
+
+                </div>
+
+
+                <!-- =========================
+                     SECOND ROW - TABLE MANAGEMENT
+                ========================== -->
+
+                <div class="content5">
+
+                    <h2>
+                        <i class="fa-solid fa-table"></i>
+                        Table Management (10 Tables)
+                    </h2>
+
+                    <div class="table-container">
+
+
+                        <!-- TABLE 1 -->
+                        <div class="table-card available">
+
+                            <h3>Table 1</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+                                
+                                View QR
+                            </button>
+
+                        </div>
+
+                        <!-- TABLE 2 -->
+                        <div class="table-card available">
+
+                            <h3>Table 2</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+                                 
+                                View QR
+                            </button>
+
+                        </div>
+
+
+                        <!-- TABLE 3 -->
+                        <div class="table-card available">
+
+                            <h3>Table 3</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+                                 View QR
+                            </button>
+
+                        </div>
+
+
+                        <!-- TABLE 4 -->
+                        <div class="table-card available">
+
+                            <h3>Table 4</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+ 
+                                View QR
+                            </button>
+
+                        </div>
+
+
+                        <!-- TABLE 5 -->
+                        <div class="table-card available">
+
+                            <h3>Table 5</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+                                
+                                View QR
+                            </button>
+
+                        </div>
+
+
+                        <!-- TABLE 6 -->
+                        <div class="table-card available">
+
+                            <h3>Table 6</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+                                
+                                View QR
+                            </button>
+
+                        </div>
+
+                        <!-- TABLE 7 -->
+                        <div class="table-card available">
+
+                            <h3>Table 7</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+                                
+                                View QR
+                            </button>
+
+                        </div>
+
+
+                        <!-- TABLE 8 -->
+                        <div class="table-card available">
+
+                            <h3>Table 8</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+                                 
+                                View QR
+                            </button>
+
+                        </div>
+
+                        <!-- TABLE 9 -->
+                        <div class="table-card available">
+
+                            <h3>Table 9</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+                                 
+                                View QR
+                            </button>
+
+                        </div>
+
+
+                        <!-- TABLE 10 -->
+                        <div class="table-card available">
+
+                            <h3>Table 10</h3>
+
+                            <i class="fa-solid fa-qrcode qr-icon"></i>
+
+                            <h4>Available</h4>
+
+                            <button class="qr-btn">
+                                 
+                                View QR
+                            </button>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================
+                     SECOND ROW - SALES PERFORMANCE
+                ========================== -->
+
+                <div class="content6">
+
+                    <h2>
+                        <i class="fa-solid fa-chart-line"></i>
+                        Sales Performance
+                    </h2>
+
+                </div>
+
+
+                <!-- =========================
+                     THIRD ROW - RECENT ORDERS
+                ========================== -->
+
+                <div class="content7">
+
+                    <h2>
+                        <i class="fa-solid fa-receipt"></i>
+                        Recent Orders
+                    </h2>
+
+                </div>
+
+
+                <!-- =========================
+                     THIRD ROW - TOP SELLING DISHES
+                ========================== -->
+
+                <div class="content8">
+
+                    <h2>
+                        <i class="fa-solid fa-trophy"></i>
+                        Top Selling Dishes
+                    </h2>
+
+                </div>
+
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

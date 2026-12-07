@@ -1,0 +1,1647 @@
+/* ==============================
+   1. GLOBAL CSS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f5fa;
+    color: #252540;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* ==============================
+   2. LEFT SIDEBAR
+================================= */
+
+.sidebar {
+    width: 258px;
+    height: 100vh;
+    background: #17172e;
+    color: white;
+    padding: 25px 18px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 5px 10px 35px;
+}
+
+.logo i {
+    font-size: 30px;
+    color: #ff914d;
+}
+
+.logo h2 {
+    font-size: 25px;
+    color: #ff914d;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    font-size: 12px;
+    color: #b5b5c9;
+}
+
+
+/* SIDEBAR MENU */
+
+.menu {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.menu li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 14px 15px;
+    margin-bottom: 7px;
+
+    border-radius: 8px;
+    cursor: pointer;
+
+    color: #b9b9cc;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.menu li i {
+    font-size: 17px;
+    width: 20px;
+    text-align: center;
+}
+
+.menu li:hover {
+    background: #29294b;
+    color: white;
+}
+
+.menu li.active {
+    background: #7047e8;
+    color: white;
+}
+
+/* MENU LINKS */
+
+.menu li a {
+    text-decoration: none;
+    color: #c5c5dc;
+    font-size: 16px;
+    display: block;
+    width: 100%;
+}
+
+.menu li:hover a {
+    color: white;
+}
+
+.menu li.active a {
+    color: white;
+}
+
+
+/* LOGOUT */
+
+.logout {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 14px 15px;
+    margin-top: auto;
+
+    color: #ff7777;
+    cursor: pointer;
+
+    border-top: 1px solid #35354e;
+}
+
+.logout:hover {
+    background: #29294b;
+    border-radius: 8px;
+}
+
+
+/* ==============================
+   3. MAIN CONTENT
+================================= */
+
+.main-content {
+    width: calc(100% - 258px);
+    margin-left: 258px;
+    min-height: 100vh;
+}
+
+
+/* ==============================
+   4. TOP NAVBAR
+================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 100px;
+    background: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 35px;
+    border-bottom: 1px solid #eeeeee;
+
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+/* WELCOME SECTION */
+
+.welcome h1 {
+    font-size: 25px;
+    color: #20203b;
+    margin-bottom: 7px;
+}
+
+.welcome p {
+    font-size: 13px;
+    color: #88889b;
+}
+
+
+/* NAV RIGHT */
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* SEARCH BOX */
+
+.nav-right input {
+    width: 230px;
+    padding: 12px 15px;
+
+    border: 1px solid #e3e3ed;
+    border-radius: 8px;
+
+    outline: none;
+    background: #f8f8fc;
+    font-size: 13px;
+}
+
+.nav-right input:focus {
+    border-color: #7047e8;
+    background: white;
+}
+
+/* NOTIFICATION */
+
+.nav-right > .fa-bell {
+    font-size: 21px;
+    color: #55556b;
+    cursor: pointer;
+}
+
+.nav-right > .fa-bell:hover {
+    color: #7047e8;
+}
+
+
+/* ==============================
+   5. ADMIN PROFILE
+================================= */
+
+.admin-profile {
+    position: relative;
+}
+
+/* PROFILE BUTTON */
+
+.profile-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    cursor: pointer;
+    list-style: none;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.profile-btn::-webkit-details-marker {
+    display: none;
+}
+
+.profile-btn::marker {
+    content: "";
+}
+
+/* USER ICON */
+
+.profile-btn > .fa-user {
+    width: 40px;
+    height: 40px;
+
+    background: #eee9ff;
+    color: #7047e8;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 17px;
+}
+
+/* PROFILE TEXT */
+
+.profile-btn h4 {
+    font-size: 14px;
+    color: #292943;
+    margin-bottom: 4px;
+}
+
+.profile-btn span {
+    font-size: 11px;
+    color: #9999a8;
+}
+
+/* DOWN ARROW */
+
+.profile-btn .arrow {
+    font-size: 12px;
+    color: #77778b;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.profile-btn:hover {
+    background: #f7f5ff;
+}
+
+.admin-profile details[open] .arrow {
+    transform: rotate(180deg);
+}
+
+
+/* ==============================
+   6. PROFILE DROPDOWN
+================================= */
+
+.profile-dropdown {
+    position: absolute;
+    top: 60px;
+    right: 0;
+
+    width: 220px;
+    background: white;
+    padding: 10px;
+
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+
+    z-index: 1000;
+    display: none;
+}
+
+.admin-profile details[open] .profile-dropdown {
+    display: block;
+}
+
+/* DROPDOWN LINKS */
+
+.profile-dropdown a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px;
+
+    text-decoration: none;
+    color: #55556b;
+    font-size: 13px;
+
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.profile-dropdown a i {
+    width: 17px;
+    text-align: center;
+}
+
+.profile-dropdown a:hover {
+    background: #f0edff;
+    color: #7047e8;
+}
+
+/* DIVIDER */
+
+.profile-dropdown hr {
+    border: none;
+    border-top: 1px solid #eeeeee;
+    margin: 7px 0;
+}
+
+
+/* ==============================
+   7. DASHBOARD MAIN GRID
+================================= */
+
+.dashboard-content {
+    padding: 30px;
+
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    gap: 20px;
+}
+
+
+/* ==============================
+   8. MENU SUMMARY CARDS
+================================= */
+
+.content1,
+.content2,
+.content3,
+.content4 {
+
+    grid-column: span 5;
+    min-height: 160px;
+
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    position: relative;
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+
+.content1:hover,
+.content2:hover,
+.content3:hover,
+.content4:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.09);
+}
+
+
+/* MAIN ICON */
+
+.content1 > i:not(.right-icon),
+.content2 > i:not(.right-icon),
+.content3 > i:not(.right-icon),
+.content4 > i:not(.right-icon) {
+    font-size: 28px;
+}
+
+
+/* TOTAL ITEMS */
+
+.content1 > i:not(.right-icon) {
+    color: #7047e8;
+}
+
+/* AVAILABLE ITEMS */
+
+.content2 > i:not(.right-icon) {
+    color: #2474e8;
+}
+
+/* OUT OF STOCK */
+
+.content3 > i:not(.right-icon) {
+    color: #159447;
+}
+
+/* CATEGORIES */
+
+.content4 > i:not(.right-icon) {
+    color: #ed831c;
+}
+
+
+/* CARD HEADING */
+
+.content1 h2,
+.content2 h2,
+.content3 h2,
+.content4 h2 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #252540;
+}
+
+
+/* RIGHT FADED ICON */
+
+.right-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-size: 65px !important;
+    opacity: 0.12;
+}
+
+/* FADED ICON COLORS */
+
+.content1 .right-icon {
+    color: #7047e8;
+}
+
+.content2 .right-icon {
+    color: #2474e8;
+}
+
+.content3 .right-icon {
+    color: #159447;
+}
+
+.content4 .right-icon {
+    color: #ed831c;
+}
+
+
+/* ==============================
+   9. MENU FILTER NAVIGATION
+================================= */
+
+.nav2-right {
+    grid-column: 1 / -1;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin: 0 0 2px;
+    padding: 14px 18px;
+
+    background: white;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+
+/* FILTER BUTTONS */
+
+.nav2-right button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 40px;
+    padding: 10px 17px;
+
+    border: 1px solid #e7e3f3;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #55556b;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav2-right button i {
+    font-size: 15px;
+}
+
+
+/* HOVER EFFECT */
+
+.nav2-right button:hover {
+    background: #f3efff;
+    border-color: #d8cdfb;
+    color: #7047e8;
+    transform: translateY(-2px);
+}
+
+
+/* ACTIVE BUTTON */
+
+.nav2-right button:first-child {
+    background: #7047e8;
+    border-color: #7047e8;
+    color: white;
+}
+
+.nav2-right button:first-child:hover {
+    background: #5732c5;
+    border-color: #5732c5;
+    color: white;
+}
+
+
+/* ADD NEW ITEM BUTTON */
+
+.nav2-right button:last-child {
+    margin-left: auto;
+
+    background: #7047e8;
+    border-color: #7047e8;
+    color: white;
+}
+
+.nav2-right button:last-child:hover {
+    background: #5732c5;
+    border-color: #5732c5;
+}
+
+/* SEARCH INPUT */
+
+.search {
+    width: 250px;
+    height: 42px;
+    padding: 0 15px;
+
+    background: white;
+    border: 1px solid #e3e3ed;
+    border-radius: 8px;
+
+    outline: none;
+    font-size: 16px;
+    color: #252540;
+
+    transition: 0.3s;
+}
+
+.search:focus {
+    border-color: #7047e8;
+    box-shadow: 0 0 5px rgba(112, 71, 232, 0.15);
+}
+
+.search::placeholder {
+    color: #9999a8;
+}
+
+
+/* CATEGORIES DROPDOWN */
+
+.categories {
+    width: 180px;
+    height: 42px;
+    padding: 0 12px;
+
+    background: white;
+    border: 1px solid #e3e3ed;
+    border-radius: 8px;
+
+    outline: none;
+    font-size: 16px;
+    color: #55556b;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.categories:focus {
+    border-color: #7047e8;
+    box-shadow: 0 0 5px rgba(112, 71, 232, 0.15);
+}
+
+
+/* ==============================
+   10. MENU ITEMS SECTION
+================================= */
+
+.content5 {
+    grid-column: 1 / -1;
+
+    min-height: 350px;
+    height: auto;
+
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.content5 > h2 {
+    font-size: 20px;
+    color: #20203b;
+    margin-bottom: 20px;
+}
+
+.content5 > h2 i {
+    color: #7047e8;
+    margin-right: 8px;
+}
+
+
+/* MENU TABLE */
+
+.menu-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.menu-table th {
+    padding: 14px 12px;
+    text-align: left;
+
+    background: #f3efff;
+    color: #252540;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.menu-table th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.menu-table th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+.menu-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eeeeee;
+
+    color: #44445b;
+    font-size: 13px;
+}
+
+.menu-table tr:hover td {
+    background: #faf9ff;
+}
+
+
+/* FOOD IMAGE */
+
+.food-image {
+    width: 65px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* FOOD NAME */
+
+.food-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #252540;
+}
+
+
+/* CATEGORY BADGES */
+
+.category-badge {
+    display: inline-block;
+    padding: 7px 12px;
+
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.main-course {
+    background: #eee5ff;
+    color: #7047e8;
+}
+
+.fast-food {
+    background: #e3f1ff;
+    color: #2474e8;
+}
+
+.desserts {
+    background: #ffe6f5;
+    color: #d63384;
+}
+
+.beverages {
+    background: #fff1ce;
+    color: #c58a28;
+}
+
+
+/* ==============================
+   11. ITEM STATUS
+================================= */
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 7px 12px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status.available {
+    background: #e0f7e9;
+    color: #159447;
+}
+
+.status.unavailable {
+    background: #ffe5e5;
+    color: #dc3545;
+}
+
+
+/* ==============================
+   12. RATING
+================================= */
+
+.rating {
+    color: #f5a623;
+}
+
+.rating span {
+    color: #44445b;
+    margin-left: 5px;
+}
+
+
+/* ==============================
+   13. ACTION BUTTONS
+================================= */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+    width: 38px;
+    height: 35px;
+
+    border-radius: 8px;
+    cursor: pointer;
+
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #f3efff;
+    border: 1px solid #d8cdfb;
+    color: #7047e8;
+}
+
+.delete-btn {
+    background: #fff0f0;
+    border: 1px solid #ffd4d4;
+    color: #dc3545;
+}
+
+.edit-btn:hover {
+    background: #7047e8;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #dc3545;
+    color: white;
+}
+
+
+/* ==============================
+   14. BOTTOM SECTIONS
+================================= */
+
+.bottom-sections {
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+    width: 100%;
+}
+
+
+/* COMMON CARDS */
+
+.content7,
+.content8 {
+    min-width: 0;
+    min-height: 300px;
+
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.content7 h2,
+.content8 h2 {
+    font-size: 20px;
+    color: #20203b;
+    margin-bottom: 20px;
+}
+
+.content7 h2 i,
+.content8 h2 i {
+    color: #7047e8;
+    margin-right: 8px;
+}
+
+
+/* ==============================
+   15. CATEGORY MANAGEMENT
+================================= */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.category-card {
+    min-height: 130px;
+    padding: 15px 10px;
+
+    border-radius: 12px;
+    border: 1px solid #e7e3f3;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+    text-align: center;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-card i {
+    font-size: 28px;
+    color: #7047e8;
+}
+
+.category-card h3 {
+    font-size: 14px;
+    color: #252540;
+}
+
+.category-card span {
+    font-size: 12px;
+    color: #88889b;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(112, 71, 232, 0.12);
+    border-color: #d8cdfb;
+}
+
+
+/* ==============================
+   16. POPULAR ITEMS
+================================= */
+
+.popular-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 12px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.popular-item:last-child {
+    border-bottom: none;
+}
+
+.popular-item img {
+    width: 55px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.popular-item .item-details {
+    flex: 1;
+}
+
+.popular-item h3 {
+    font-size: 14px;
+    color: #252540;
+    margin-bottom: 5px;
+}
+
+.popular-item span {
+    font-size: 12px;
+    color: #88889b;
+}
+
+.popular-item .popular-price {
+    padding: 8px 12px;
+
+    background: #f0eaff;
+    color: #7047e8;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   17. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-right {
+        gap: 12px;
+    }
+
+    .nav-right input {
+        width: 160px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .content1,
+    .content2,
+    .content3,
+    .content4 {
+        grid-column: span 10;
+    }
+
+    .bottom-sections {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .sidebar {
+        width: 75px;
+        padding: 20px 10px;
+    }
+
+    .logo {
+        justify-content: center;
+        padding: 5px 0 30px;
+    }
+
+    .logo h2,
+    .logo span,
+    .menu li a,
+    .logout span {
+        display: none;
+    }
+
+    .menu li {
+        justify-content: center;
+        padding: 14px 5px;
+    }
+
+    .menu li i {
+        font-size: 20px;
+    }
+
+    .logout {
+        justify-content: center;
+        padding: 14px 5px;
+    }
+
+    .main-content {
+        width: calc(100% - 75px);
+        margin-left: 75px;
+    }
+
+    .navbar {
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-right input {
+        width: 130px;
+    }
+
+    .dashboard-content {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .content1,
+    .content2,
+    .content3,
+    .content4 {
+        grid-column: span 20;
+        min-height: 160px;
+    }
+
+    .right-icon {
+        font-size: 55px !important;
+    }
+
+    .nav2-right {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .nav2-right button {
+        flex: 1 1 calc(50% - 8px);
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .nav2-right button:last-child {
+        margin-left: 0;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .nav2-right button {
+        flex-basis: 100%;
+    }
+
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+ 
+
+/* =============================
+      CONTENT 5 - Menu Items
+================================ */
+
+
+.content5 {
+    grid-column: 1 / -1;
+    min-height: 350px;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* HEADER */
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.item i {
+    font-size: 23px;
+    color: #7047e8;
+}
+
+.item h2 {
+    font-size: 20px;
+    color: #252540;
+}
+
+/* HR */
+
+.content5 hr {
+    border: none;
+    border-top: 1px solid #eeeeee;
+    margin-bottom: 20px;
+}
+
+/* TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.table thead th {
+    padding: 15px 12px;
+    text-align: left;
+    background: #f3efff;
+    color: #252540;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.table thead th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.table thead th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+/* TABLE ROW */
+
+.table tbody td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #eeeeee;
+    color: #44445b;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.table tbody tr:hover {
+    background: #faf9ff;
+}
+
+/* FOOD IMAGE */
+
+.food-image {
+    width: 60px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* CATEGORY */
+
+.category {
+    background: #eee5ff;
+    color: #7047e8;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* STATUS */
+
+.available {
+    background: #e0f7e9;
+    color: #159447;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.unavailable {
+    background: #ffe5e5;
+    color: #dc3545;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* RATING */
+
+.star {
+    color: #f5a623;
+}
+
+/* ACTION BUTTONS */
+
+.edit-btn,
+.delete-btn {
+    width: 35px;
+    height: 33px;
+    border-radius: 7px;
+    cursor: pointer;
+    border: none;
+    margin-right: 5px;
+}
+
+.edit-btn {
+    background: #f3efff;
+    color: #7047e8;
+}
+
+.delete-btn {
+    background: #fff0f0;
+    color: #dc3545;
+}
+
+.edit-btn:hover {
+    background: #7047e8;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #dc3545;
+    color: white;
+}
+.food-image {
+    width: 60px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* =============================
+      CONTENT 6 - CATEGORY
+================================ */
+/* =============================
+      CONTENT 6 - CATEGORY MANAGEMENT
+================================ */
+
+.content6 {
+    grid-column: span 10;
+    min-height: 350px;
+    height: auto;
+
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =============================
+      CATEGORY MANAGEMENT HEADER
+================================ */
+
+.management {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.management > i {
+    font-size: 23px;
+    color: #7047e8;
+}
+
+.management h2 {
+    font-size: 20px;
+    color: #252540;
+    font-weight: 600;
+}
+
+.management button {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 11px 16px;
+
+    background: #7047e8;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.management button:hover {
+    background: #5732c5;
+}
+
+
+/* =============================
+      CATEGORY GRID
+================================ */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+
+    margin-top: 25px;
+    width: 100%;
+}
+
+
+/* =============================
+      CATEGORY BOX
+================================ */
+
+.category-grid .item {
+    min-height: 120px;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+    padding: 12px 5px;
+
+    background: #f8f6ff;
+    border: 1px solid #e7e0ff;
+    border-radius: 10px;
+
+    text-align: center;
+    transition: 0.3s;
+}
+
+
+/* =============================
+      CATEGORY ICON
+================================ */
+
+.category-grid .item > i {
+    font-size: 27px;
+    color: #7047e8;
+}
+
+
+/* =============================
+      CATEGORY NAME
+================================ */
+
+.category-grid .item h2 {
+    font-size: 13px;
+    color: #252540;
+    font-weight: 600;
+}
+
+
+/* =============================
+      ITEM COUNT
+================================ */
+
+.category-grid .item span {
+    font-size: 11px;
+    color: #88889b;
+}
+
+
+/* =============================
+      HOVER EFFECT
+================================ */
+
+.category-grid .item:hover {
+    background: #f0eaff;
+    border-color: #7047e8;
+    transform: translateY(-2px);
+}
+
+
+/* =============================
+      RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 650px) {
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =============================
+      CONTENT 7 - POPULAR ITEMS
+================================ */
+.content7 {
+    grid-column: span 10;
+    min-height: 350px;
+    height: auto;
+
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.management {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.management > i {
+    font-size: 23px;
+    color: #7047e8;
+}
+
+.management h2 {
+    font-size: 20px;
+    color: #252540;
+    font-weight: 600;
+}
+
+.management button {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 11px 16px;
+
+    background: #7047e8;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.management button:hover {
+    background: #5732c5;
+}
+
+/* CATEGORY GRID */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* CATEGORY BOX */
+
+.category-grid .item {
+    min-height: 100px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px;
+
+    background: #f8f6ff;
+    border: 1px solid #e7e0ff;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+/* CATEGORY ICON */
+
+.category-grid .item i {
+    font-size: 25px;
+    color: #7047e8;
+}
+
+/* CATEGORY NAME */
+
+.category-grid .item h2 {
+    font-size: 15px;
+    color: #252540;
+}
+
+/* ITEM COUNT */
+
+.category-grid .item span {
+    margin-left: auto;
+    font-size: 12px;
+    color: #88889b;
+}
+
+/* HOVER */
+
+.category-grid .item:hover {
+    background: #f0eaff;
+    border-color: #7047e8;
+    transform: translateY(-2px);
+}
+
+.popular.items {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.popular.items > i {
+    font-size: 23px;
+    color: #ed831c;
+}
+
+.popular.items h2 {
+    font-size: 20px;
+    color: #252540;
+    font-weight: 600;
+}
+
+.popular.items button {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 10px 15px;
+
+    background: #f3efff;
+    color: #7047e8;
+
+    border: 1px solid #d8cdfb;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.popular.items button:hover {
+    background: #7047e8;
+    color: white;
+}
+
+.popular.items button i {
+    font-size: 14px;
+}
