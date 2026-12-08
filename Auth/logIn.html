@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nivala - Admin Login</title>
+    <title>Nivala - Login Form</title>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <!-- CSS File -->
-    <link rel="stylesheet" href="../Admin/logIn.css">
+    <link rel="stylesheet" href="../Auth/logIn.css">
     <!-- JS File -->
     <script src="logIn.js"></script>
 </head>
@@ -58,11 +58,11 @@
             </div>
 
             <div class="login-heading">
-                <h2>Admin Login</h2>
+                <h2>Login Form</h2>
                 <p>Welcome back! Please login to your account.</p>
             </div>
 
-            <form id="loginForm">
+            <form id="loginForm"  onsubmit="return validation()">
                 <div class="input-group">
                     <label for="email">Email Address</label>
 
@@ -96,7 +96,7 @@
                     <i class="fa-solid fa-arrow-right"></i>
                 </button>
 
-                <p id="message">New to Nivala?<a href="">Create an account</a></p>
+                <p id="message">New to Nivala?<a href="createAccount.html">Create an account</a></p>
 
                  <p id="message"></p>
 
