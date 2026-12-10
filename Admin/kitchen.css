@@ -723,3 +723,22 @@ body {
     font-size: 65px !important;
     opacity: 0.12;
 }
+ 
+
+/* 12-column grid mein har box 4 columns lega */
+
+.content-5,
+.content-6,
+.content-7,
+.content-8,
+.content-9,
+.content-10 {
+    grid-column: span 10;
+    min-height: 350px;
+    height: auto;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
