@@ -22,16 +22,13 @@
         <!-- LEFT SIDEBAR -->
         <aside class="sidebar">
 
-            <!-- Logo -->
             <div class="logo">
-
                 <i class="fa-solid fa-utensils"></i>
 
                 <div>
                     <h2>Nivala</h2>
                     <span>Restaurant</span>
                 </div>
-
             </div>
 
             <!-- Sidebar Menu -->
@@ -91,11 +88,8 @@
 
             <!-- Logout -->
             <div class="logout">
-
                 <i class="fa-solid fa-right-from-bracket"></i>
-
                 <span>Logout</span>
-
             </div>
 
         </aside>
@@ -107,22 +101,16 @@
             <!-- TOP NAVBAR -->
             <nav class="navbar">
 
-                <!-- Welcome Section -->
                 <div class="welcome">
-
                     <h1>Menu</h1>
-
                     <p>Manage your restaurant menu items and categories👋</p>
-
                 </div>
 
                 <!-- Navbar Right Section -->
                 <div class="nav-right">
 
-                    <!-- Search -->
                     <input type="text" id="t1" placeholder="Search anything...">
 
-                    <!-- Notification -->
                     <i class="fa-regular fa-bell"></i>
 
                     <!-- Admin Profile Dropdown -->
@@ -188,9 +176,7 @@
             <section class="dashboard-content">
 
 
-                <!-- ==============================
-                     TOTAL ITEMS
-                =============================== -->
+                <!-- TOTAL ITEMS -->
 
                 <div class="content1">
 
@@ -200,7 +186,6 @@
 
                     <div class="card-info">
                         <h2>Total Items</h2>
-
                     </div>
 
                     <i class="fa-solid fa-utensils right-icon"></i>
@@ -208,9 +193,7 @@
                 </div>
 
 
-                <!-- ==============================
-                     AVAILABLE ITEMS
-                =============================== -->
+                <!-- AVAILABLE ITEMS -->
 
                 <div class="content2">
 
@@ -220,7 +203,6 @@
 
                     <div class="card-info">
                         <h2>Available Items</h2>
-
                     </div>
 
                     <i class="fa-solid fa-circle-check right-icon"></i>
@@ -228,9 +210,7 @@
                 </div>
 
 
-                <!-- ==============================
-                     OUT OF STOCK
-                =============================== -->
+                <!-- OUT OF STOCK -->
 
                 <div class="content3">
 
@@ -240,7 +220,6 @@
 
                     <div class="card-info">
                         <h2>Out of Stock</h2>
-
                     </div>
 
                     <i class="fa-solid fa-box-open right-icon"></i>
@@ -248,9 +227,7 @@
                 </div>
 
 
-                <!-- ==============================
-                     CATEGORIES
-                =============================== -->
+                <!-- CATEGORIES -->
 
                 <div class="content4">
 
@@ -260,7 +237,6 @@
 
                     <div class="card-info">
                         <h2>Categories</h2>
-
                     </div>
 
                     <i class="fa-solid fa-layer-group right-icon"></i>
@@ -268,15 +244,12 @@
                 </div>
 
 
-                <!-- ==============================
-                     MENU FILTER NAVIGATION
-                =============================== -->
+                <!-- MENU FILTER NAVIGATION -->
 
                 <div class="nav2-right">
-                    <!-- Items Input -->
+
                     <input type="text" id="search" class="search" placeholder="Search menu item...">
 
-                    <!-- Categories Dropdown -->
                     <select name="categories" id="categories" class="categories">
                         <option value="all">All Categories</option>
                         <option value="paneer">Paneer</option>
@@ -307,6 +280,9 @@
 
                 </div>
 
+
+                <!-- MENU ITEMS TABLE -->
+
                 <div class="content5">
 
                     <div class="item">
@@ -317,6 +293,7 @@
                     <hr>
 
                     <div class="table-container">
+
                         <table class="table">
 
                             <thead>
@@ -332,21 +309,28 @@
                                 </tr>
                             </thead>
 
+
                             <tbody>
-                                <!-- Menu items yahan add honge -->
-                                <!-- product-1 -->
+
+                                <!-- PRODUCT 1 -->
+
                                 <tr>
                                     <td>1</td>
-                                    <td>
 
+                                    <td>
+                                        <img src="../Assets/panner.jpg" alt="Panner" class="food-image">
                                     </td>
+
                                     <td>Panner</td>
                                     <td>Main Course</td>
                                     <td>₹250</td>
+
                                     <td>
                                         <span class="available">Available</span>
                                     </td>
+
                                     <td>4.8 ⭐</td>
+
                                     <td>
                                         <button class="edit-btn">
                                             <i class="fa-solid fa-pen"></i>
@@ -356,21 +340,28 @@
                                             <i class="fa-solid fa-trash"></i>
                                         </button>
                                     </td>
-
                                 </tr>
-                                <!-- /product -2 -->
+
+
+                                <!-- PRODUCT 2 -->
+
                                 <tr>
                                     <td>2</td>
-                                    <td>
 
+                                    <td>
+                                        <img src="../Assets/VegBurger.jpg" alt="Veg Burger" class="food-image">
                                     </td>
+
                                     <td>Veg Burger</td>
                                     <td>Fast Food</td>
                                     <td>₹120</td>
+
                                     <td>
                                         <span class="available">Available</span>
                                     </td>
+
                                     <td>4.5 ⭐</td>
+
                                     <td>
                                         <button class="edit-btn">
                                             <i class="fa-solid fa-pen"></i>
@@ -380,21 +371,28 @@
                                             <i class="fa-solid fa-trash"></i>
                                         </button>
                                     </td>
-
                                 </tr>
-                                <!-- product-3 -->
+
+
+                                <!-- PRODUCT 3 -->
+
                                 <tr>
                                     <td>3</td>
-                                    <td>
 
+                                    <td>
+                                        <img src="../Assets/mango-lassi.jpg" alt="Mango Lassi" class="food-image">
                                     </td>
+
                                     <td>Mango Lassi</td>
                                     <td>Beverages</td>
                                     <td>₹199</td>
+
                                     <td>
-                                        <span class="available">Unavailable</span>
+                                        <span class="unavailable">Unavailable</span>
                                     </td>
+
                                     <td>4.6 ⭐</td>
+
                                     <td>
                                         <button class="edit-btn">
                                             <i class="fa-solid fa-pen"></i>
@@ -404,21 +402,29 @@
                                             <i class="fa-solid fa-trash"></i>
                                         </button>
                                     </td>
-
                                 </tr>
-                                <!-- product-4 -->
+
+
+                                <!-- PRODUCT 4 -->
+
                                 <tr>
                                     <td>4</td>
-                                    <td>
 
+                                    <td>
+                                        <img src="../Assets/ChocolateBrownie.jpg" alt="Chocolate Brownie"
+                                            class="food-image">
                                     </td>
+
                                     <td>Chocolate Brownie</td>
                                     <td>Desserts</td>
                                     <td>₹129</td>
+
                                     <td>
                                         <span class="available">Available</span>
                                     </td>
+
                                     <td>4.7 ⭐</td>
+
                                     <td>
                                         <button class="edit-btn">
                                             <i class="fa-solid fa-pen"></i>
@@ -428,25 +434,32 @@
                                             <i class="fa-solid fa-trash"></i>
                                         </button>
                                     </td>
-
                                 </tr>
+
                             </tbody>
 
                         </table>
+
                     </div>
 
                 </div>
 
+
+                <!-- CATEGORY MANAGEMENT -->
+
                 <div class="content6">
 
                     <div class="management">
+
                         <i class="fa-solid fa-layer-group"></i>
+
                         <h2>Category Management</h2>
 
                         <button>
                             <i class="fa-solid fa-plus"></i>
                             Add Category
                         </button>
+
                     </div>
 
                     <div class="category-grid">
@@ -479,14 +492,83 @@
 
                 </div>
 
+
+                <!-- POPULAR ITEMS -->
+
+                <!-- POPULAR ITEMS -->
+
                 <div class="content7">
-                    <div class="popular items">
-                        <i class="fa-solid fa-fire"></i>
-                        <h2>Popular Items</h2>
+
+                    <div class="popular-header">
+
+                        <div class="popular-title">
+                            <i class="fa-solid fa-fire"></i>
+                            <h2>Popular Items</h2>
+                        </div>
+
                         <button>
                             View All
                             <i class="fa-solid fa-arrow-right"></i>
                         </button>
+
+                    </div>
+
+
+                    <div class="popular-list">
+
+                        <!-- ITEM 1 -->
+
+                        <div class="popular-item">
+
+                            <img src="../Assets/panner.jpg" alt="Paneer Butter Masala">
+
+                            <i class="fa-solid fa-crown crown-icon"></i>
+
+                            <div class="popular-info">
+                                <h4>Paneer Butter Masala</h4>
+                                <p>256 orders</p>
+                            </div>
+
+                            <strong>₹299</strong>
+
+                        </div>
+
+
+                        <!-- ITEM 2 -->
+
+                        <div class="popular-item">
+
+                            <img src="../Assets/Margherita-Pizza.jpg" alt="Margherita Pizza">
+
+                            <i class="fa-solid fa-crown crown-icon"></i>
+
+                            <div class="popular-info">
+                                <h4>Margherita Pizza</h4>
+                                <p>198 orders</p>
+                            </div>
+
+                            <strong>₹349</strong>
+
+                        </div>
+
+
+                        <!-- ITEM 3 -->
+
+                        <div class="popular-item">
+
+                            <img src="../Assets/VegBurger.jpg" alt="Veg Burger">
+
+                            <i class="fa-solid fa-crown crown-icon"></i>
+
+                            <div class="popular-info">
+                                <h4>Veg Burger</h4>
+                                <p>176 orders</p>
+                            </div>
+
+                            <strong>₹149</strong>
+
+                        </div>
+
                     </div>
 
                 </div>

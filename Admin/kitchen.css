@@ -1,4 +1,3 @@
-
 /* ==============================
    1. GLOBAL CSS
 ================================= */
@@ -90,8 +89,20 @@ body {
     text-align: center;
 }
 
+.menu li a {
+    text-decoration: none;
+    color: #c5c5dc;
+    font-size: 16px;
+    display: block;
+    width: 100%;
+}
+
 .menu li:hover {
     background: #29294b;
+    color: white;
+}
+
+.menu li:hover a {
     color: white;
 }
 
@@ -99,6 +110,10 @@ body {
 
 .menu li.active {
     background: #7047e8;
+    color: white;
+}
+
+.menu li.active a {
     color: white;
 }
 
@@ -140,14 +155,11 @@ body {
     width: 100%;
     min-height: 100px;
     background: white;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     padding: 20px 35px;
     border-bottom: 1px solid #eeeeee;
-
     position: sticky;
     top: 0;
     z-index: 999;
@@ -342,7 +354,7 @@ body {
 .dashboard-content {
     padding: 30px;
     display: grid;
-    grid-template-columns: repeat(20, 1fr);
+    grid-template-columns: repeat(12, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -355,7 +367,7 @@ body {
 .content2,
 .content3,
 .content4 {
-    grid-column: span 5;
+    grid-column: span 3;
     min-height: 160px;
     background: white;
     border-radius: 12px;
@@ -364,6 +376,8 @@ body {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    position: relative;
+    overflow: hidden;
 }
 
 .content1 > i,
@@ -395,6 +409,15 @@ body {
 .content4 h2 {
     font-size: 17px;
     color: #252540;
+}
+
+.right-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 65px !important;
+    opacity: 0.12;
 }
 
 
@@ -604,27 +627,323 @@ body {
     color: #7047e8;
     margin-right: 8px;
 }
-.menu li a {
-    text-decoration: none;
-    color: #c5c5dc;
-    font-size: 16px;
-    display: block;
+
+
+/* ==============================
+   13. NAV2-RIGHT
+================================= */
+
+.nav2-right {
+    grid-column: 1 / -1;
     width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0 0 2px;
+    padding: 14px 18px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
 }
 
-/* Hover */
-.menu li:hover a {
+/* FILTER BUTTONS */
+
+.nav2-right button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 40px;
+    padding: 10px 17px;
+    border: 1px solid #e7e3f3;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #55556b;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* ICONS */
+
+.nav2-right button i {
+    font-size: 15px;
+}
+
+/* HOVER EFFECT */
+
+.nav2-right button:hover {
+    background: #f3efff;
+    border-color: #d8cdfb;
+    color: #7047e8;
+    transform: translateY(-2px);
+}
+
+/* ACTIVE BUTTON */
+
+.nav2-right button:first-child {
+    background: #7047e8;
+    border-color: #7047e8;
     color: white;
 }
 
-/* Active menu */
-.menu li.active a {
+.nav2-right button:first-child:hover {
+    background: #5732c5;
+    border-color: #5732c5;
+    color: white;
+}
+
+/* ADD TABLE BUTTON */
+
+.nav2-right button:last-child {
+    margin-left: auto;
+    background-color: #5732c5;
     color: white;
 }
 
 
 /* ==============================
-   13. RESPONSIVE DESIGN
+   14. SORT CONTAINER
+================================= */
+
+.sort-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.sort-container label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+}
+
+.sort-container select {
+    padding: 9px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    outline: none;
+}
+
+
+/* ==============================
+   15. KITCHEN ORDER GRID
+================================= */
+
+/* SIX ORDER BOXES */
+
+.content-5,
+.content-6,
+.content-7,
+.content-8,
+.content-9,
+.content-10 {
+    grid-column: span 4;
+    width: 100%;
+    min-width: 0;
+    min-height: 330px;
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid #e9e9f2;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ORDER HEADER */
+
+.order-header {
+    width: 100%;
+    padding: 10px;
+    border-radius: 7px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.new-order .order-header {
+    background: #eeeaff;
+    color: #7047e8;
+}
+
+.preparing-order .order-header {
+    background: #fff1e7;
+    color: #e77c30;
+}
+
+.ready-order .order-header {
+    background: #eaf4ff;
+    color: #3687df;
+}
+
+.completed-order .order-header {
+    background: #e9f8ef;
+    color: #239b5b;
+}
+
+
+/* ORDER INFORMATION */
+
+.order-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.order-info h3 {
+    font-size: 15px;
+    color: #20203b;
+}
+
+.order-info span {
+    font-size: 12px;
+    color: #7047e8;
+}
+
+
+/* TIME */
+
+.order-time {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.time-red {
+    color: #dc5555;
+}
+
+.time-orange {
+    color: #e58a35;
+}
+
+.time-blue {
+    color: #3687df;
+}
+
+.time-green {
+    color: #239b5b;
+}
+
+
+/* FOOD ITEMS */
+
+.food-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.food-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #444;
+}
+
+.food-item strong {
+    font-size: 12px;
+    white-space: nowrap;
+    color: #20203b;
+}
+
+
+/* SPECIAL NOTE */
+
+.special-note {
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+    margin-top: auto;
+    margin-bottom: 15px;
+    font-size: 11px;
+    color: #555;
+}
+
+
+/* BUTTONS */
+
+.start-btn,
+.update-btn,
+.ready-btn,
+.complete-btn {
+    min-height: 36px;
+    padding: 0 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.start-btn {
+    width: 100%;
+    border: none;
+    background: #7047e8;
+    color: white;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+.update-btn {
+    flex: 1;
+    border: 1px solid #7047e8;
+    background: white;
+    color: #7047e8;
+}
+
+.ready-btn {
+    flex: 1;
+    border: none;
+    background: #7047e8;
+    color: white;
+}
+
+.complete-btn {
+    width: 100%;
+    border: none;
+    background: #239b5b;
+    color: white;
+}
+
+
+/* COMPLETED */
+
+.completed-message {
+    text-align: center;
+    padding: 10px;
+    background: #e9f8ef;
+    color: #239b5b;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ==============================
+   16. RESPONSIVE DESIGN
 ================================= */
 
 @media (max-width: 1100px) {
@@ -644,101 +963,73 @@ body {
     .nav-right input {
         width: 160px;
     }
+
+    .content1,
+    .content2,
+    .content3,
+    .content4,
+    .content-5,
+    .content-6,
+    .content-7,
+    .content-8,
+    .content-9,
+    .content-10 {
+        grid-column: span 6;
+    }
+
+    .content5 {
+        grid-column: span 12;
+    }
 }
 
-/* ==============================
-   7. DASHBOARD MAIN GRID
-================================= */
 
-.dashboard-content {
-    padding: 30px;
-    display: grid;
-    grid-template-columns: repeat(20, 1fr);
-    gap: 20px;
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .content1,
+    .content2,
+    .content3,
+    .content4,
+    .content-5,
+    .content-6,
+    .content-7,
+    .content-8,
+    .content-9,
+    .content-10 {
+        grid-column: span 12;
+    }
+
+    .table-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nav2-right {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .nav2-right button {
+        flex: 1 1 calc(50% - 8px);
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .nav2-right button:last-child {
+        margin-left: 0;
+    }
+
+    .sort-container {
+        margin-left: 0;
+    }
 }
 
 
-/* ==============================
-   8. FIRST ROW - SUMMARY CARDS
-================================= */
+/* SMALL MOBILE */
 
-.content1,
-.content2,
-.content3,
-.content4 {
-    grid-column: span 5;
-    min-height: 160px;
-    background: white;
-    border-radius: 12px;
-    padding: 20px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
+@media (max-width: 380px) {
 
-.content1 > i,
-.content2 > i,
-.content3 > i,
-.content4 > i {
-    font-size: 28px;
-}
-
-.content1 > i {
-    color: #7047e8;
-}
-
-.content2 > i {
-    color: #2474e8;
-}
-
-.content3 > i {
-    color: #159447;
-}
-
-.content4 > i {
-    color: #ed831c;
-}
-
-.content1 h2,
-.content2 h2,
-.content3 h2,
-.content4 h2 {
-    font-size: 17px;
-    color: #252540;
-}
-.content1,
-.content2,
-.content3,
-.content4 {
-    position: relative;
-    overflow: hidden;
-}
-
-.right-icon {
-    position: absolute;
-    right: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 65px !important;
-    opacity: 0.12;
-}
- 
-
-/* 12-column grid mein har box 4 columns lega */
-
-.content-5,
-.content-6,
-.content-7,
-.content-8,
-.content-9,
-.content-10 {
-    grid-column: span 10;
-    min-height: 350px;
-    height: auto;
-    background: white;
-    border-radius: 12px;
-    padding: 20px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
-    box-sizing: border-box;
+    .nav2-right button {
+        flex-basis: 100%;
+    }
 }

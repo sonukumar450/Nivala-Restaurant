@@ -220,27 +220,289 @@
 
                 </div>
 
-                <div class="content-5">
+
+                <!-- nav2 -->
+
+                <div class="nav2-right">
+                    <button>
+                        <i class="fa-solid fa-table-cells"></i>
+                        All Orders
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-bell"></i>
+                        New
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-fire"></i>
+                        Preparing
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-bell-concierge"></i>
+                        Ready
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Completed
+                    </button>
+                    <div class="sort-container">
+                        <label for="sortOrders">Sort:</label>
+
+                        <select id="sortOrders" name="sortOrders">
+                            <option value="newest">Newest First</option>
+                            <option value="oldest">Oldest First</option>
+                            <option value="longest-waiting">Longest Waiting</option>
+                            <option value="shortest-waiting">Shortest Waiting</option>
+                            <option value="table-asc">Table Number (Low to High)</option>
+                            <option value="table-desc">Table Number (High to Low)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- ORDER 101 -->
+                <div class="content-5 order-card new-order">
+
+                    <div class="order-header">
+                        <span><i class="fa-solid fa-bell"></i> New Order</span>
+                    </div>
+
+                    <div class="order-info">
+                        <h3>#ORD101</h3>
+                        <span><i class="fa-solid fa-chair"></i> Table T-05</span>
+                    </div>
+
+                    <div class="order-time">
+                        <span><i class="fa-regular fa-clock"></i> 10:30 AM</span>
+                        <span class="time-red">2 min ago</span>
+                    </div>
+
+                    <div class="food-items">
+                        <div class="food-item">
+                            <span>🍛 2 × Paneer Butter Masala</span>
+                            <strong>₹300</strong>
+                        </div>
+                        <div class="food-item">
+                            <span>🫓 1 × Butter Naan</span>
+                            <strong>₹50</strong>
+                        </div>
+                        <div class="food-item">
+                            <span>☕ 2 × Cold Coffee</span>
+                            <strong>₹200</strong>
+                        </div>
+                    </div>
+
+                    <div class="special-note">
+                        <i class="fa-regular fa-comment"></i> Special: Less Spicy
+                    </div>
+
+                    <button class="start-btn">
+                        <i class="fa-solid fa-play"></i> Start Preparing
+                    </button>
 
                 </div>
-                <div class="content-6">
+
+
+                <!-- ORDER 102 -->
+                <div class="content-6 order-card preparing-order">
+
+                    <div class="order-header">
+                        <span><i class="fa-solid fa-fire"></i> Preparing</span>
+                    </div>
+
+                    <div class="order-info">
+                        <h3>#ORD102</h3>
+                        <span><i class="fa-solid fa-chair"></i> Table T-02</span>
+                    </div>
+
+                    <div class="order-time">
+                        <span>10:25 AM</span>
+                        <span class="time-orange">7 min ago</span>
+                    </div>
+
+                    <div class="food-items">
+                        <div class="food-item">
+                            <span>🍕 1 × Margherita Pizza</span>
+                            <strong>₹450</strong>
+                        </div>
+                        <div class="food-item">
+                            <span>🥗 1 × Greek Salad</span>
+                            <strong>₹180</strong>
+                        </div>
+                    </div>
+
+                    <div class="special-note">
+                        <i class="fa-regular fa-comment"></i> Special: No Onion
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="update-btn">Update Status</button>
+                        <button class="ready-btn">Mark Ready</button>
+                    </div>
 
                 </div>
-                <div class="content-7">
+
+
+                <!-- ORDER 103 -->
+                <div class="content-7 order-card preparing-order">
+
+                    <div class="order-header">
+                        <span><i class="fa-solid fa-fire"></i> Preparing</span>
+                    </div>
+
+                    <div class="order-info">
+                        <h3>#ORD103</h3>
+                        <span><i class="fa-solid fa-chair"></i> Table T-08</span>
+                    </div>
+
+                    <div class="order-time">
+                        <span>10:20 AM</span>
+                        <span class="time-orange">12 min ago</span>
+                    </div>
+
+                    <div class="food-items">
+                        <div class="food-item">
+                            <span>🍔 2 × Veg Burger</span>
+                            <strong>₹300</strong>
+                        </div>
+                        <div class="food-item">
+                            <span>🍟 1 × French Fries</span>
+                            <strong>₹120</strong>
+                        </div>
+                    </div>
+
+                    <div class="special-note">
+                        <i class="fa-regular fa-comment"></i> Extra Cheese
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="update-btn">Update Status</button>
+                        <button class="ready-btn">Mark Ready</button>
+                    </div>
 
                 </div>
-                <div class="content-8">
-                    
-                </div>
-                <div class="content-9">
+
+
+                <!-- ORDER 104 -->
+                <div class="content-8 order-card ready-order">
+
+                    <div class="order-header">
+                        <span><i class="fa-solid fa-bell-concierge"></i> Ready to Serve</span>
+                    </div>
+
+                    <div class="order-info">
+                        <h3>#ORD104</h3>
+                        <span><i class="fa-solid fa-chair"></i> Table T-03</span>
+                    </div>
+
+                    <div class="order-time">
+                        <span>10:10 AM</span>
+                        <span class="time-blue">20 min ago</span>
+                    </div>
+
+                    <div class="food-items">
+                        <div class="food-item">
+                            <span>🍝 1 × Alfredo Pasta</span>
+                            <strong>₹350</strong>
+                        </div>
+                        <div class="food-item">
+                            <span>🍞 2 × Garlic Bread</span>
+                            <strong>₹140</strong>
+                        </div>
+                    </div>
+
+                    <div class="special-note">
+                        <i class="fa-regular fa-comment"></i> Serve Hot
+                    </div>
+
+                    <button class="complete-btn">
+                        <i class="fa-solid fa-check"></i> Mark Completed
+                    </button>
 
                 </div>
-                <div class="content-10">
-                    
+
+
+                <!-- ORDER 105 -->
+                <div class="content-9 order-card ready-order">
+
+                    <div class="order-header">
+                        <span><i class="fa-solid fa-bell-concierge"></i> Ready to Serve</span>
+                    </div>
+
+                    <div class="order-info">
+                        <h3>#ORD105</h3>
+                        <span><i class="fa-solid fa-chair"></i> Table T-04</span>
+                    </div>
+
+                    <div class="order-time">
+                        <span>10:05 AM</span>
+                        <span class="time-blue">25 min ago</span>
+                    </div>
+
+                    <div class="food-items">
+                        <div class="food-item">
+                            <span>🍚 1 × Veg Biryani</span>
+                            <strong>₹280</strong>
+                        </div>
+                        <div class="food-item">
+                            <span>🥣 1 × Raita</span>
+                            <strong>₹60</strong>
+                        </div>
+                    </div>
+
+                    <div class="special-note">
+                        <i class="fa-regular fa-comment"></i> No Coriander
+                    </div>
+
+                    <button class="complete-btn">
+                        <i class="fa-solid fa-check"></i> Mark Completed
+                    </button>
+
+                </div>
+
+
+                <!-- ORDER 106 -->
+                <div class="content-10 order-card completed-order">
+
+                    <div class="order-header">
+                        <span><i class="fa-solid fa-circle-check"></i> Completed</span>
+                    </div>
+
+                    <div class="order-info">
+                        <h3>#ORD106</h3>
+                        <span><i class="fa-solid fa-chair"></i> Table T-01</span>
+                    </div>
+
+                    <div class="order-time">
+                        <span>09:50 AM</span>
+                        <span class="time-green">40 min ago</span>
+                    </div>
+
+                    <div class="food-items">
+                        <div class="food-item">
+                            <span>🍱 1 × North Indian Thali</span>
+                            <strong>₹350</strong>
+                        </div>
+                        <div class="food-item">
+                            <span>🍮 1 × Gulab Jamun</span>
+                            <strong>₹80</strong>
+                        </div>
+                    </div>
+
+                    <div class="special-note">
+                        <i class="fa-regular fa-comment"></i> Delivered to Table
+                    </div>
+
+                    <div class="completed-message">
+                        <i class="fa-solid fa-circle-check"></i> Order Completed
+                    </div>
+
                 </div>
 
             </section>
-        </main>    
+        </main>
 </body>
 
 </html>

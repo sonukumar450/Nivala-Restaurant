@@ -763,3 +763,361 @@ body {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
+/* =================================
+   COMMON SECTION HEADER
+================================= */
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.section-header h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    color: #20203b;
+    margin: 0;
+}
+
+.section-header h2 i {
+    color: #7047e8;
+    font-size: 21px;
+}
+
+.view-all {
+    color: #5732c5;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* =================================
+   SALES PERFORMANCE
+================================= */
+
+.content6 {
+    grid-column: span 8;
+    min-width: 0;
+    min-height: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #eeeeF5;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+/* SALES FILTER */
+
+.sales-filter {
+    padding: 9px 12px;
+    border: 1px solid #e4e4ed;
+    border-radius: 8px;
+    background: white;
+    color: #303047;
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+}
+
+/* CHART LAYOUT */
+
+.sales-chart {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    height: 265px;
+}
+
+.chart-y-axis {
+    width: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px 0 28px;
+    text-align: right;
+}
+
+.chart-y-axis span {
+    font-size: 12px;
+    color: #77778b;
+}
+
+.chart-area {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sales-svg {
+    width: 100%;
+    height: 235px;
+    overflow: visible;
+}
+
+/* GRID LINES */
+
+.grid-line {
+    stroke: #eeeeF4;
+    stroke-width: 1;
+}
+
+/* CHART AREA COLOR */
+
+.chart-fill {
+    fill: rgba(112, 71, 232, 0.12);
+}
+
+/* CHART LINE */
+
+.chart-line {
+    fill: none;
+    stroke: #6034cf;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* CHART POINTS */
+
+.chart-point {
+    fill: #6034cf;
+    stroke: white;
+    stroke-width: 2;
+}
+
+/* X AXIS */
+
+.chart-x-axis {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 8px;
+}
+
+.chart-x-axis span {
+    font-size: 12px;
+    color: #45455c;
+}
+
+
+/* =================================
+   RECENT ORDERS
+================================= */
+
+.content7 {
+    grid-column: span 12;
+    min-width: 0;
+    min-height: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #eeeeF5;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+/* TABLE */
+
+.recent-order-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.recent-order-table table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.recent-order-table th {
+    padding: 12px 8px;
+    background: #f7f5ff;
+    color: #55556b;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.recent-order-table td {
+    padding: 13px 8px;
+    border-bottom: 1px solid #eeeeF4;
+    color: #303047;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.recent-order-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ORDER STATUS */
+
+.order-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.preparing {
+    background: #fff1d3;
+    color: #b77708;
+}
+
+.served {
+    background: #e3f7e9;
+    color: #16833a;
+}
+
+.completed {
+    background: #eee8ff;
+    color: #5732c5;
+}
+
+
+/* =================================
+   TOP SELLING DISHES
+================================= */
+
+.content8 {
+    grid-column: span 8;
+    min-width: 0;
+    min-height: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #eeeeF5;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+/* DISH LIST */
+
+.selling-dishes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INDIVIDUAL DISH */
+
+.dish-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eeeeF4;
+}
+
+.dish-item:last-child {
+    border-bottom: none;
+}
+
+/* FOOD IMAGE */
+
+.dish-item img {
+    width: 65px;
+    height: 48px;
+    min-width: 65px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* DISH INFORMATION */
+
+.dish-info {
+    width: 125px;
+    min-width: 0;
+}
+
+.dish-info h4 {
+    font-size: 13px;
+    color: #252540;
+    margin-bottom: 5px;
+}
+
+.dish-info p {
+    font-size: 12px;
+    color: #77778b;
+}
+
+/* PROGRESS BAR */
+
+.dish-progress {
+    flex: 1;
+    min-width: 30px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 8px;
+    background: #e9e9f1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #6034cf;
+    border-radius: 10px;
+}
+
+/* DISH PRICE */
+
+.dish-item strong {
+    font-size: 14px;
+    color: #20203b;
+    white-space: nowrap;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1100px) {
+
+    .content6,
+    .content7,
+    .content8 {
+        grid-column: span 20;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .content6,
+    .content7,
+    .content8 {
+        grid-column: span 20;
+        padding: 15px;
+    }
+
+    .dish-item {
+        gap: 8px;
+    }
+
+    .dish-info {
+        width: 100px;
+    }
+
+    .dish-item img {
+        width: 50px;
+        min-width: 50px;
+        height: 45px;
+    }
+
+}

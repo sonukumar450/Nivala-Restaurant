@@ -1168,3 +1168,479 @@ body {
     }
 
 }
+
+/* =================================
+   RECENT RESERVATIONS
+================================= */
+
+.content7 {
+    min-width: 0;
+    min-height: 260px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.reservation-header,
+.activity-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.reservation-header h2,
+.activity-header h2 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 17px;
+    color: #20203b;
+    margin: 0;
+}
+
+.reservation-header h2 i {
+    color: #7047e8;
+    font-size: 19px;
+}
+
+.reservation-header a,
+.activity-header a {
+    text-decoration: none;
+    color: #7047e8;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.reservation-header a:hover,
+.activity-header a:hover {
+    color: #5732c5;
+}
+
+
+/* RESERVATION TABLE */
+
+.reservation-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.reservation-table table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.reservation-table th {
+    font-size: 11px;
+    font-weight: 600;
+    color: #77778b;
+    padding: 10px 6px;
+    white-space: nowrap;
+}
+
+.reservation-table td {
+    font-size: 11px;
+    color: #55556b;
+    padding: 13px 6px;
+    border-bottom: 1px solid #eeeeF4;
+    white-space: nowrap;
+}
+
+.reservation-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* CUSTOMER */
+
+.customer-info {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #45455c;
+    font-weight: 500;
+}
+
+.customer-info i {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #f0ebff;
+    color: #7047e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+}
+
+/* RESERVATION STATUS */
+
+.confirmed,
+.pending {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 15px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.confirmed {
+    background: #e6f7ed;
+    color: #26965a;
+}
+
+.pending {
+    background: #fff3df;
+    color: #c28a27;
+}
+
+
+/* =================================
+   TABLE ACTIVITY
+================================= */
+
+.content8 {
+    min-width: 0;
+    min-height: 260px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+/* ACTIVITY HEADER */
+
+.activity-header h2 i {
+    color: #7047e8;
+    font-size: 18px;
+}
+
+/* ACTIVITY LIST */
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    margin-top: 25px;
+}
+
+/* ACTIVITY ITEM */
+
+.activity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+/* ACTIVITY DOT */
+
+.activity-dot {
+    width: 9px;
+    height: 9px;
+    min-width: 9px;
+    border-radius: 50%;
+    margin-top: 5px;
+}
+
+.green-dot {
+    background: #39a96b;
+}
+
+.purple-dot {
+    background: #7047e8;
+}
+
+/* ACTIVITY DETAILS */
+
+.activity-info h4 {
+    font-size: 12px;
+    font-weight: 600;
+    color: #252540;
+    margin-bottom: 5px;
+}
+
+.activity-info p {
+    font-size: 10px;
+    color: #88889b;
+}
+
+.activity-info p span {
+    margin: 0 5px;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 650px) {
+
+    .content7,
+    .content8 {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .reservation-table th,
+    .reservation-table td {
+        padding: 10px 5px;
+    }
+
+}
+
+/* =================================
+   BOTTOM SECTION - PROFESSIONAL UI
+================================= */
+
+/* COMMON CARD DESIGN */
+
+.content7,
+.content8,
+.content9 {
+    background: #ffffff;
+    border: 1px solid #eeeeF5;
+    border-radius: 14px;
+    padding: 22px;
+    min-width: 0;
+    min-height: 300px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 15px rgba(30, 30, 60, 0.05);
+}
+
+/* COMMON HEADINGS */
+
+.reservation-header,
+.activity-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.reservation-header h2,
+.activity-header h2,
+.content9 h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 650;
+    color: #20203b;
+    margin: 0;
+}
+
+.reservation-header h2 i,
+.activity-header h2 i {
+    color: #7047e8;
+    font-size: 19px;
+}
+
+/* VIEW ALL */
+
+.reservation-header a,
+.activity-header a {
+    color: #7047e8;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =================================
+   RECENT RESERVATIONS
+================================= */
+
+.reservation-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.reservation-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.reservation-table th {
+    text-align: left;
+    padding: 12px 7px;
+    font-size: 12px;
+    color: #85859a;
+    font-weight: 600;
+    border-bottom: 1px solid #eeeeF4;
+}
+
+.reservation-table td {
+    padding: 15px 7px;
+    font-size: 12px;
+    color: #45455c;
+    border-bottom: 1px solid #f0f0f5;
+    white-space: nowrap;
+}
+
+.reservation-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.customer-info {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.customer-info i {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #f1edff;
+    color: #7047e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* STATUS */
+
+.confirmed,
+.pending {
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.confirmed {
+    color: #23965b;
+    background: #e8f7ef;
+}
+
+.pending {
+    color: #c28a27;
+    background: #fff4df;
+}
+
+/* =================================
+   TABLE ACTIVITY
+================================= */
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    margin-top: 28px;
+}
+
+.activity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.activity-dot {
+    width: 10px;
+    height: 10px;
+    min-width: 10px;
+    border-radius: 50%;
+    margin-top: 4px;
+}
+
+.green-dot {
+    background: #35a86b;
+}
+
+.purple-dot {
+    background: #7047e8;
+}
+
+.activity-info h4 {
+    color: #292940;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.activity-info p {
+    color: #88889b;
+    font-size: 11px;
+}
+
+/* =================================
+   QUICK ACTIONS
+================================= */
+
+.content9 h2 {
+    margin-bottom: 22px;
+}
+
+.quick-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.quick-action {
+    min-height: 115px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.quick-action i {
+    font-size: 25px;
+}
+
+.quick-action span {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.quick-action:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+.quick-action:nth-child(1) {
+    background: #f2edff;
+    color: #7047e8;
+}
+
+.quick-action:nth-child(2) {
+    background: #edf4ff;
+    color: #3478df;
+}
+
+.quick-action:nth-child(3) {
+    background: #eaf8f1;
+    color: #239b63;
+}
+
+.quick-action:nth-child(4) {
+    background: #f4efff;
+    color: #7047e8;
+}
+
+/* Guests Column Center Alignment */
+
+.reservation-table th:nth-child(4),
+.reservation-table td:nth-child(4) {
+    text-align: center !important;
+    vertical-align: middle;
+}
+
+/* Guests Column Width */
+
+.reservation-table th:nth-child(4),
+.reservation-table td:nth-child(4) {
+    min-width: 65px;
+}

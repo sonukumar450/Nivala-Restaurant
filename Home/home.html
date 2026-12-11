@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nivala - Home Page</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="home.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <!-- LOGO -->
+
+            <a href="#" class="logo">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <div>
+                    <h2>Nivala</h2>
+                    <span>Restaurant</span>
+                </div>
+
+            </a>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="nav-links">
+
+                <a href="#home" class="active">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About Us</a>
+                <a href="#reserve">Reserve Table</a>
+                <a href="#contact">Contact</a>
+
+            </nav>
+
+
+            <!-- NAV ACTIONS -->
+
+            <div class="nav-actions">
+
+                <button class="nav-icon" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>2</span>
+                </a>
+
+                <a href="../Auth/createAccount.html" class="login-btn">Login</a>
+
+                <a href="../Auth/login.html" class="login-btn">SingUp</a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-container">
+
+            <div class="hero-content">
+
+                <span class="welcome-text">
+                    <span></span>
+                    Welcome to Nivala
+                </span>
+
+                <h1>
+                    Delicious Food<br>
+                    Great <span>Ambience</span>
+                </h1>
+
+                <p>
+                    Experience the best dining with a perfect blend of
+                    flavors, comfort and technology.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#menu" class="order-btn">
+                        Order Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#reserve" class="reserve-btn">
+                        Reserve Table
+                    </a>
+
+                </div>
+
+
+                <!-- HERO FEATURES -->
+
+                <div class="hero-features">
+
+                    <div class="hero-feature">
+
+                        <i class="fa-solid fa-qrcode"></i>
+
+                        <div>
+                            <h4>Scan & Order</h4>
+                            <p>Order directly from<br>your table</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="hero-feature">
+
+                        <i class="fa-solid fa-user-chef"></i>
+
+                        <div>
+                            <h4>Fresh & Tasty</h4>
+                            <p>Chef crafted<br>meals daily</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="hero-feature">
+
+                        <i class="fa-solid fa-bolt"></i>
+
+                        <div>
+                            <h4>Fast Service</h4>
+                            <p>Quick preparation<br>and delivery</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO IMAGE -->
+
+            <div class="hero-image">
+                <img src="../Assets/DeliciousPasta1.png" alt="Delicious Pasta">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FEATURES BAR
+    ========================== -->
+
+    <section class="features-bar">
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-bell-concierge orange"></i>
+
+            <div>
+                <h4>Wide Menu</h4>
+                <p>Veg & Non-Veg dishes</p>
+            </div>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-seedling green"></i>
+
+            <div>
+                <h4>Quality Ingredients</h4>
+                <p>Fresh and handpicked</p>
+            </div>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-users orange"></i>
+
+            <div>
+                <h4>Dine In & Takeaway</h4>
+                <p>Your choice, our service</p>
+            </div>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <i class="fa-regular fa-star orange"></i>
+
+            <div>
+                <h4>Rated 4.8/5</h4>
+                <p>By our happy customers</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         POPULAR DISHES
+    ========================== -->
+
+    <section class="popular-section" id="menu">
+
+        <div class="section-title">
+
+            <span></span>
+            <h2>Our Popular Dishes</h2>
+            <span></span>
+
+        </div>
+
+
+        <div class="popular-wrapper">
+
+            <button class="slider-arrow left-arrow" aria-label="Previous">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+
+            <div class="popular-dishes">
+
+
+                <!-- DISH 1 -->
+
+                <div class="dish-card">
+
+                    <img src="../Assets/PaneerButterMasala.png" alt="Paneer Butter Masala">
+
+                    <div class="dish-details">
+
+                        <h4>Paneer Butter Masala</h4>
+
+                        <div class="dish-price">
+                            <strong>₹255</strong>
+
+                            <button aria-label="Add Paneer Butter Masala">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DISH 2 -->
+
+                <div class="dish-card">
+
+                    <img src="../Assets/VegPizza.png" alt="Veg Pizza">
+
+                    <div class="dish-details">
+
+                        <h4>Veg Pizza</h4>
+
+                        <div class="dish-price">
+                            <strong>₹299</strong>
+
+                            <button aria-label="Add Veg Pizza">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DISH 3 -->
+
+                <div class="dish-card">
+
+                    <img src="../Assets/ClassicBurger.png" alt="Classic Burger">
+
+                    <div class="dish-details">
+
+                        <h4>Classic Burger</h4>
+
+                        <div class="dish-price">
+                            <strong>₹149</strong>
+
+                            <button aria-label="Add Classic Burger">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DISH 4 -->
+
+                <div class="dish-card">
+
+                    <img src="../Assets/ChickenBiryani.png" alt="Chicken Biryani">
+
+                    <div class="dish-details">
+
+                        <h4>Chicken Biryani</h4>
+
+                        <div class="dish-price">
+                            <strong>₹320</strong>
+
+                            <button aria-label="Add Chicken Biryani">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DISH 5 -->
+
+                <div class="dish-card">
+
+                    <img src="../Assets/ChineseNoodles.png" alt="Chinese Noodles">
+
+                    <div class="dish-details">
+
+                        <h4>Chinese Noodles</h4>
+
+                        <div class="dish-price">
+                            <strong>₹199</strong>
+
+                            <button aria-label="Add Chinese Noodles">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DISH 6 -->
+
+                <div class="dish-card">
+
+                    <img src="../Assets/VegThali.png" alt="Veg Thali">
+
+                    <div class="dish-details">
+
+                        <h4>Veg Thali</h4>
+
+                        <div class="dish-price">
+                            <strong>₹220</strong>
+
+                            <button aria-label="Add Veg Thali">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <button class="slider-arrow right-arrow" aria-label="Next">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         WHY CHOOSE NIVALA
+    ========================== -->
+
+    <section class="why-section">
+
+        <div class="why-heading">
+
+            <h2>
+                Why Choose<br>
+                <span>Nivala?</span>
+            </h2>
+
+            <div></div>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-seedling green"></i>
+
+            <h3>Fresh Ingredients</h3>
+
+            <p>We use high-quality,<br>fresh ingredients.</p>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-truck-fast orange"></i>
+
+            <h3>Fast Delivery</h3>
+
+            <p>Quick service at<br>your table.</p>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-award purple"></i>
+
+            <h3>Best Quality Food</h3>
+
+            <p>Delicious and<br>hygienic meals.</p>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-qrcode blue"></i>
+
+            <h3>Easy QR Ordering</h3>
+
+            <p>Scan, order and<br>enjoy – it's simple!</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         EXPLORE MENU
+    ========================== -->
+
+    <section class="explore-section">
+
+        <div class="section-title">
+
+            <span></span>
+            <h2>Explore Our Menu</h2>
+            <span></span>
+
+        </div>
+
+
+        <div class="category-list">
+
+
+            <a href="#" class="category-card">
+
+                <img src="Assets/starters.jpg" alt="Starters">
+
+                <h3>
+                    <i class="fa-solid fa-bowl-food"></i>
+                    Starters
+                </h3>
+
+            </a>
+
+
+            <a href="#" class="category-card">
+
+                <img src="Assets/main-course.jpg" alt="Main Course">
+
+                <h3>
+                    <i class="fa-solid fa-utensils"></i>
+                    Main Course
+                </h3>
+
+            </a>
+
+
+            <a href="#" class="category-card active-category">
+
+                <img src="Assets/pizza-category.jpg" alt="Pizza and Burger">
+
+                <h3>
+                    <i class="fa-solid fa-pizza-slice"></i>
+                    Pizza & Burger
+                </h3>
+
+            </a>
+
+
+            <a href="#" class="category-card">
+
+                <img src="Assets/desserts.jpg" alt="Desserts">
+
+                <h3>
+                    <i class="fa-solid fa-cake-candles"></i>
+                    Desserts
+                </h3>
+
+            </a>
+
+
+            <a href="#" class="category-card">
+
+                <img src="Assets/beverages.jpg" alt="Beverages">
+
+                <h3>
+                    <i class="fa-solid fa-mug-hot"></i>
+                    Beverages
+                </h3>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SPECIAL OFFER
+    ========================== -->
+
+    <section class="offer-section">
+
+        <div class="offer-title">
+
+            <h2>
+                Delicious Moments,<br>
+                <span>Special Offers!</span>
+            </h2>
+
+        </div>
+
+
+        <div class="offer-content">
+
+            <i class="fa-solid fa-tag"></i>
+
+            <div>
+                <h2>Get <span>20% OFF</span></h2>
+
+                <h4>on your first order.</h4>
+
+                <p>Order your favourite food today.</p>
+            </div>
+
+            <a href="#menu">
+                Order Now
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="offer-image">
+            <img src="Assets/offer-food.png" alt="Burger and Fries">
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HOW IT WORKS
+    ========================== -->
+
+    <section class="how-section">
+
+        <div class="section-title">
+
+            <span></span>
+            <h2>How It Works</h2>
+            <span></span>
+
+        </div>
+
+
+        <div class="steps-container">
+
+
+            <div class="step">
+
+                <div class="step-icon">
+                    <i class="fa-solid fa-qrcode"></i>
+                </div>
+
+                <div class="step-info">
+
+                    <h3>1. Scan QR Code</h3>
+
+                    <p>Scan the QR on your table<br>
+                        to open the menu.</p>
+
+                </div>
+
+            </div>
+
+
+            <i class="fa-solid fa-arrow-right step-arrow"></i>
+
+
+            <div class="step">
+
+                <div class="step-icon">
+                    <i class="fa-solid fa-bell-concierge"></i>
+                </div>
+
+                <div class="step-info">
+
+                    <h3>2. Choose Your Food</h3>
+
+                    <p>Explore the menu and<br>
+                        select your favourite dishes.</p>
+
+                </div>
+
+            </div>
+
+
+            <i class="fa-solid fa-arrow-right step-arrow"></i>
+
+
+            <div class="step">
+
+                <div class="step-icon">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+
+                <div class="step-info">
+
+                    <h3>3. Enjoy Your Meal</h3>
+
+                    <p>Your order goes to the kitchen<br>
+                        and is served fresh at your table.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT + TESTIMONIAL
+    ========================== -->
+
+    <section class="about-review-section" id="about">
+
+
+        <!-- ABOUT NIVALA -->
+
+        <div class="about-image">
+
+            <img src="Assets/restaurant.jpg" alt="Nivala Restaurant">
+
+        </div>
+
+
+        <div class="about-content">
+
+            <h2>About <span>Nivala</span></h2>
+
+            <p>
+                Nivala is a modern dining restaurant that brings together
+                great food, a comfortable ambience and smart technology
+                like QR ordering. Our mission is to serve delicious,
+                high-quality meals with a seamless and enjoyable dining
+                experience.
+            </p>
+
+
+            <div class="about-features">
+
+                <div>
+                    <i class="fa-solid fa-user-chef orange"></i>
+                    <strong>Experienced<br>Chefs</strong>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-leaf green"></i>
+                    <strong>Hygienic<br>Kitchen</strong>
+                </div>
+
+                <div>
+                    <i class="fa-regular fa-heart orange"></i>
+                    <strong>Customer<br>First</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CUSTOMER REVIEW -->
+
+        <div class="testimonial">
+
+            <div class="testimonial-header">
+
+                <h2>What Our Customers Say</h2>
+
+                <div class="review-arrows">
+
+                    <button aria-label="Previous review">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+
+                    <button aria-label="Next review">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <img src="Assets/customer.jpg" alt="Rohan Kumar">
+
+                <div class="review-content">
+
+                    <h4>Rohan Kumar</h4>
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        Amazing food and great service! The QR
+                        ordering made it super easy and fast.
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-quote-right quote-icon"></i>
+
+            </div>
+
+
+            <div class="review-dots">
+                <span class="selected"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT & LOCATION
+    ========================== -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact & Location</h2>
+
+        <div class="contact-container">
+
+
+            <div class="contact-info">
+
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <div>
+                        <h4>Our Address</h4>
+                        <p>NH-58, Meerut Road,<br>Delhi, India – 110058</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>+91 98765 43210</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>support@nivala.in</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Mon – Sun<br>11:00 AM – 11:00 PM</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MAP -->
+
+            <div class="map-container">
+
+                <iframe
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=77.65%2C28.97%2C77.75%2C29.05&layer=mapnik"
+                    loading="lazy" title="Nivala Restaurant Location">
+                </iframe>
+
+                <span class="map-label">
+                    Nivala Restaurant
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <!-- FOOTER LOGO -->
+
+            <div class="footer-about">
+
+                <a href="#" class="logo">
+
+                    <i class="fa-solid fa-utensils"></i>
+
+                    <div>
+                        <h2>Nivala</h2>
+                        <span>Restaurant</span>
+                    </div>
+
+                </a>
+
+                <p>
+                    A modern restaurant with great food,
+                    comfortable ambience and smart dining experience.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About Us</a>
+                <a href="#reserve">Reserve Table</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <!-- MENU CATEGORIES -->
+
+            <div class="footer-column">
+
+                <h3>Menu Categories</h3>
+
+                <a href="#menu">Starters</a>
+                <a href="#menu">Main Course</a>
+                <a href="#menu">Pizza & Burger</a>
+                <a href="#menu">Desserts</a>
+                <a href="#menu">Beverages</a>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-column footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    NH-58, Meerut Road, Delhi – 110058
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 98765 43210
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@nivala.in
+                </p>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="footer-column social-column">
+
+                <h3>Follow Us</h3>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="copyright">
+
+            <p>
+                © 2026 Nivala Restaurant. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
