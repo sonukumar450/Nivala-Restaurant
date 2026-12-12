@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nivala - Admin Staff</title>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    
+
     <!-- CSS File -->
     <link rel="stylesheet" href="staff.css">
 </head>
+
 <body>
-     <div class="container">
+    <div class="container">
 
         <!-- LEFT SIDEBAR -->
         <aside class="sidebar">
@@ -29,51 +31,51 @@
             </div>
 
             <!-- Sidebar Menu -->
-           <ul class="menu">
+            <ul class="menu">
 
                 <li>
                     <i class="fa-solid fa-house"></i>
-                     <a href="Dashboard.html">Dashboard</a> 
+                    <a href="Dashboard.html">Dashboard</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-table"></i>
-                    <a href="table.html">Tables</a> 
+                    <a href="table.html">Tables</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-book-open"></i>
-                    <a href="menu.html">Menu</a> 
+                    <a href="menu.html">Menu</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-receipt"></i>
-                    <a href="order.html">Orders</a> 
+                    <a href="order.html">Orders</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-fire-burner"></i>
-                     <a href="kitchen.html">Kitchen</a> 
+                    <a href="kitchen.html">Kitchen</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-box"></i>
-                     <a href="inventory.html">Inventory</a> 
+                    <a href="inventory.html">Inventory</a>
                 </li>
 
                 <li class="active">
                     <i class="fa-solid fa-users"></i>
-                    <a href="staff.html">Staff</a> 
+                    <a href="staff.html">Staff</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-user-group"></i>
-                    <a href="customers.html">Customers</a> 
+                    <a href="customers.html">Customers</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-chart-line"></i>
-                    <a href="reports.html">Reports</a> 
+                    <a href="reports.html">Reports</a>
                 </li>
 
                 <li>
@@ -104,9 +106,9 @@
                 <!-- Welcome Section -->
                 <div class="welcome">
 
-                    <h1>Staff</h1>
+                    <h1>Staff Management</h1>
 
-                    <p>Welcome back, Staff 👋</p>
+                    <p>Manage your restaurant staff,roles and access. 👋</p>
 
                 </div>
 
@@ -176,5 +178,539 @@
                 </div>
 
             </nav>
+
+
+
+            <section class="dashboard-content">
+                <div class="content1">
+
+
+                    <i class="fa-solid fa-users"></i>
+                    <h2>Total Staff</h2>
+
+                    <i class="fa-solid fa-users right-icon"></i>
+
+                </div>
+
+
+                <div class="content2">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                    <h2>Active Staff</h2>
+
+                    <i class="fa-solid fa-user-check right-icon"></i>
+
+                </div>
+
+
+                <div class="content3">
+
+                    <i class="fa-solid fa-calendar-minus"></i>
+                    <h2>On Leave</h2>
+
+                    <i class="fa-solid fa-calendar-minus right-icon"></i>
+
+                </div>
+
+
+                <div class="content4">
+
+                    <i class="fa-solid fa-user-slash"></i>
+                    <h2>Inactive</h2>
+
+                    <i class="fa-solid fa-user-slash right-icon"></i>
+
+                </div>
+
+
+                <!-- ==============================
+                     MENU FILTER NAVIGATION
+                =============================== -->
+
+                <div class="nav2-right">
+
+
+
+                    <!-- Categories Dropdown -->
+                    <select name="role" id="role" class="role">
+                        <option value="all">All Role</option>
+                        <option value="chef">Chef</option>
+                        <option value="waiter">Waiter</option>
+                        <option value="manager">Manager</option>
+                        <option value="host">Host</option>
+                    </select>
+
+                    <!-- Order Status Buttons -->
+                    <button class="active">
+                        <i class="fa-solid fa-users"></i>
+                        All Staff
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-user-check"></i>
+                        Active
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-calendar-minus"></i>
+                        On Leave
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-user-slash"></i>
+                        Inactive
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-plus"></i>
+                        Add New Staff
+                    </button>
+
+                </div>
+
+
+
+                <div class="content5">
+
+                    <!-- Heading -->
+                    <div class="item">
+                        <i class="fa-solid fa-users"></i>
+                        <h2>Staff Members</h2>
+
+                        <span class="order-count">
+                            Showing 1–5 of 248 orders
+                        </span>
+                    </div>
+
+                    <hr>
+
+                    <!-- Orders Table -->
+                    <div class="table-container">
+
+                        <table class="table">
+
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Staff Name</th>
+                                    <th>Role</th>
+                                    <th>Phone</th>
+                                    <th>Shift</th>
+                                    <th>Join Date</th>
+                                    <th>Gender</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <!-- Order 1 -->
+                                <tr>
+                                    <td>1</td>
+
+                                    <td class="customer">
+                                        <span class="avatar">S</span>
+                                        Sonu Kumar
+                                    </td>
+
+                                    <td>
+                                        Chef
+
+                                    </td>
+
+                                    <td>
+                                        +91 9876542388
+                                    </td>
+
+                                    <td>
+                                        Morning
+                                    </td>
+
+                                    <td>25 Dec 2025</td>
+
+                                    <td>
+                                        Male
+                                    </td>
+
+                                    <td>
+                                        <span class="Active">
+
+                                            <i class="fa-solid fa-user-check"></i>
+                                            Active
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+
+                                <!-- Order 2 -->
+                                <tr>
+                                    <td>2</td>
+                                    <td class="customer">
+                                        <span class="avatar">S</span>
+                                        Muskan Kumari
+                                    </td>
+
+                                    <td>
+                                        Waiter
+                                    </td>
+
+
+                                    <td>
+                                        +91 9876542347
+                                    </td>
+
+                                    <td>
+                                        Full Day
+                                    </td>
+
+                                    <td>23 sep 2025</td>
+
+                                    <td>
+                                        Female
+                                    </td>
+
+                                    <td>
+                                        <span class="OnLeave">
+                                            <i class="fa-solid fa-calendar-minus"></i>
+                                            On Leave
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+
+                                <!-- Order 3 -->
+                                <tr>
+                                    <td>3</td>
+
+                                    <td class="customer">
+                                        <span class="avatar">S</span>
+                                        Monu Kumar
+                                    </td>
+
+                                    <td>
+                                        Bartender
+                                    </td>
+                                    <td>
+                                        +91 9876542355
+                                    </td>
+
+                                    <td>
+                                        Evening
+                                    </td>
+
+                                    <td>15 Aug 2025</td>
+
+                                    <td>
+                                        Male
+                                    </td>
+
+                                    <td>
+                                        <span class="Inactive">
+                                            <i class="fa-solid fa-user-slash"></i>
+                                            Inactive
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+
+                                <!-- Order 4 -->
+                                <tr>
+                                    <td>4</td>
+
+                                    <td class="customer">
+                                        <span class="avatar">S</span>
+                                        Priya Kumari
+                                    </td>
+
+                                    <td>
+                                        Host
+                                    </td>
+
+                                    <td>
+                                        +91 9876542344
+                                    </td>
+
+                                    <td>
+                                        Morning
+                                    </td>
+
+                                    <td>10 Mar 2020</td>
+
+                                    <td>
+                                        Female
+                                    </td>
+
+                                    <td>
+                                        <span class="OnLeave">
+                                            <i class="fa-solid fa-calendar-minus"></i>
+                                            On Leave
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+
+                                <!-- Order 5 -->
+                                <tr>
+                                    <td>5</td>
+
+                                    <td class="customer">
+                                        <span class="avatar">S</span>
+                                        Ravi Kumar
+                                    </td>
+
+                                    <td>
+                                        Manager
+                                    </td>
+
+                                    <td>
+                                        +91 9876542322
+                                    </td>
+
+                                    <td>
+                                        Full Day
+                                    </td>
+
+                                    <td>12 Jan 2024</td>
+
+                                    <td>
+                                        Male
+                                    </td>
+
+                                    <td>
+                                        <span class="Inactive">
+
+                                            <i class="fa-solid fa-user-slash"></i>
+                                            Inactive
+
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ORDER STATUS OVERVIEW -->
+
+                <div class="content-6">
+
+                    <h2>
+                          <i class="fa-solid fa-users"></i>
+                        Staff Overview
+                    </h2>
+
+                    <div class="status-overview">
+
+                        <!-- DONUT CHART -->
+
+                        <div class="donut-chart">
+                            <div class="chart-center">
+                                <h3>220</h3>
+                                <span>Total Staff</span>
+                            </div>
+                        </div>
+
+
+                        <!-- STATUS DETAILS -->
+
+                        <div class="status-details">
+
+                            <div class="status-item">
+                                <span class="status-dot pending-dot"></span>
+                                <p>Kitchen</p>
+                                <strong>18</strong>
+                                <small>(7%)</small>
+                            </div>
+
+                            <div class="status-item">
+                                <span class="status-dot preparing-dot"></span>
+                                <p>Service</p>
+                                <strong>12</strong>
+                                <small>(5%)</small>
+                            </div>
+
+                            <div class="status-item">
+                                <span class="status-dot ready-dot"></span>
+                                <p>Management</p>
+                                <strong>10</strong>
+                                <small>(4%)</small>
+                            </div>
+
+                            <div class="status-item">
+                                <span class="status-dot ready-dot"></span>
+                                <p>Other</p>
+                                <strong>10</strong>
+                                <small>(4%)</small>
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RECENT ORDERS -->
+
+                <div class="content-7">
+
+                    <div class="recent-header">
+
+                        <h2>
+                            <i class="fa-regular fa-clock"></i>
+                            Recent Staff Activity
+                        </h2>
+
+                        <a href="#">View All <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </div>
+
+                    <div class="recent-orders">
+
+
+
+                        <div class="activity-list">
+
+                            <!-- Stock In -->
+                            <div class="activity-item">
+                                <div class="activity-icon stock-in">
+                                    <i class="fa-solid fa-plus"></i>
+                                </div>
+
+                                <div class="activity-info">
+                                    <p><strong>New Staff</strong> – Rahul(Chef) joined</p>
+                                </div>
+
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+
+                            <!-- Stock Out -->
+                            <div class="activity-item">
+                                <div class="activity-icon stock-out">
+                                    <i class="fa-solid fa-calendar-minus"></i>
+                                </div>
+
+                                <div class="activity-info">
+                                    <p><strong>Leave</strong> – Amit(Bartender) on leave</p>
+                                </div>
+
+                                <span class="activity-time">4 hours ago</span>
+                            </div>
+
+                            <!-- Stock In -->
+                            <div class="activity-item">
+                                <div class="activity-icon stock-in">
+                                    <i class="fa-solid fa-user-slash"></i>
+                                </div>
+
+                                <div class="activity-info">
+                                    <p><strong>Inactive</strong> – Neha (Host) deactivated</p>
+                                </div>
+
+                                <span class="activity-time">6 hours ago</span>
+                            </div>
+
+                            <!-- Updated -->
+                            <div class="activity-item">
+                                <div class="activity-icon stock-update">
+                                    <i class="fa-solid fa-pen"></i>
+                                </div>
+
+                                <div class="activity-info">
+                                    <p><strong>Updated</strong> – Sonu (Waiter) role changed</p>
+                                </div>
+
+                                <span class="activity-time">8 hours ago</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+            </section>
+        </main>
 </body>
+
 </html>

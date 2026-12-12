@@ -1,4 +1,3 @@
-
 /* ==============================
    1. GLOBAL CSS
 ================================= */
@@ -103,16 +102,15 @@ body {
     width: 100%;
 }
 
-/* Hover */
 .menu li:hover a {
     color: white;
 }
 
 /* Active menu */
+
 .menu li.active a {
     color: white;
 }
-/* ACTIVE MENU */
 
 .menu li.active {
     background: #7047e8;
@@ -157,14 +155,11 @@ body {
     width: 100%;
     min-height: 100px;
     background: white;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     padding: 20px 35px;
     border-bottom: 1px solid #eeeeee;
-
     position: sticky;
     top: 0;
     z-index: 999;
@@ -362,7 +357,7 @@ body {
     grid-template-columns: repeat(20, 1fr);
     gap: 20px;
 }
- 
+
 
 /* ==============================
    8. FIRST ROW - SUMMARY CARDS
@@ -392,6 +387,8 @@ body {
     font-size: 28px;
 }
 
+/* DIFFERENT ICON COLORS */
+
 .content1 > i {
     color: #7047e8;
 }
@@ -415,6 +412,7 @@ body {
     font-size: 17px;
     color: #252540;
 }
+
 .right-icon {
     position: absolute;
     right: 20px;
@@ -763,6 +761,7 @@ body {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
 
 /* =================================
    COMMON SECTION HEADER
