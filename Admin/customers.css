@@ -1,4 +1,3 @@
-
 /* ==============================
    1. GLOBAL CSS
 ================================= */
@@ -37,6 +36,7 @@ body {
     display: flex;
     flex-direction: column;
     overflow-y: auto;
+    z-index: 1000;
 }
 
 /* LOGO */
@@ -90,15 +90,29 @@ body {
     text-align: center;
 }
 
+.menu li a {
+    text-decoration: none;
+    color: #c5c5dc;
+    font-size: 15px;
+    display: block;
+    width: 100%;
+}
+
 .menu li:hover {
     background: #29294b;
     color: white;
 }
 
-/* ACTIVE MENU */
+.menu li:hover a {
+    color: white;
+}
 
 .menu li.active {
     background: #7047e8;
+    color: white;
+}
+
+.menu li.active a {
     color: white;
 }
 
@@ -129,6 +143,7 @@ body {
     width: calc(100% - 258px);
     margin-left: 258px;
     min-height: 100vh;
+    min-width: 0;
 }
 
 
@@ -140,20 +155,17 @@ body {
     width: 100%;
     min-height: 100px;
     background: white;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     padding: 20px 35px;
     border-bottom: 1px solid #eeeeee;
-
     position: sticky;
     top: 0;
     z-index: 999;
 }
 
-/* WELCOME SECTION */
+/* WELCOME */
 
 .welcome h1 {
     font-size: 25px;
@@ -174,7 +186,7 @@ body {
     gap: 25px;
 }
 
-/* SEARCH BOX */
+/* SEARCH */
 
 .nav-right input {
     width: 230px;
@@ -191,7 +203,7 @@ body {
     background: white;
 }
 
-/* NOTIFICATION ICON */
+/* NOTIFICATION */
 
 .nav-right > .fa-bell {
     font-size: 21px;
@@ -211,8 +223,6 @@ body {
 .admin-profile {
     position: relative;
 }
-
-/* PROFILE BUTTON */
 
 .profile-btn {
     display: flex;
@@ -259,8 +269,6 @@ body {
     color: #9999a8;
 }
 
-/* DOWN ARROW */
-
 .profile-btn .arrow {
     font-size: 12px;
     color: #77778b;
@@ -272,16 +280,11 @@ body {
     background: #f7f5ff;
 }
 
-/* ARROW ROTATION */
-
 .admin-profile details[open] .arrow {
     transform: rotate(180deg);
 }
 
-
-/* ==============================
-   6. PROFILE DROPDOWN
-================================= */
+/* PROFILE DROPDOWN */
 
 .profile-dropdown {
     position: absolute;
@@ -296,13 +299,9 @@ body {
     display: none;
 }
 
-/* SHOW DROPDOWN */
-
 .admin-profile details[open] .profile-dropdown {
     display: block;
 }
-
-/* DROPDOWN LINKS */
 
 .profile-dropdown a {
     display: flex;
@@ -326,8 +325,6 @@ body {
     color: #7047e8;
 }
 
-/* DROPDOWN DIVIDER */
-
 .profile-dropdown hr {
     border: none;
     border-top: 1px solid #eeeeee;
@@ -336,19 +333,20 @@ body {
 
 
 /* ==============================
-   7. DASHBOARD MAIN GRID
+   6. DASHBOARD MAIN GRID
 ================================= */
 
 .dashboard-content {
     padding: 30px;
     display: grid;
-    grid-template-columns: repeat(20, 1fr);
+    grid-template-columns: repeat(20, minmax(0, 1fr));
     gap: 20px;
+    width: 100%;
 }
 
 
 /* ==============================
-   8. FIRST ROW - SUMMARY CARDS
+   7. CUSTOMER SUMMARY CARDS
 ================================= */
 
 .content1,
@@ -356,6 +354,7 @@ body {
 .content3,
 .content4 {
     grid-column: span 5;
+    min-width: 0;
     min-height: 160px;
     background: white;
     border-radius: 12px;
@@ -364,30 +363,36 @@ body {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    position: relative;
+    overflow: hidden;
 }
 
-.content1 > i,
-.content2 > i,
-.content3 > i,
-.content4 > i {
+/* MAIN ICONS */
+
+.content1 > i:not(.right-icon),
+.content2 > i:not(.right-icon),
+.content3 > i:not(.right-icon),
+.content4 > i:not(.right-icon) {
     font-size: 28px;
 }
 
-.content1 > i {
+.content1 > i:not(.right-icon) {
     color: #7047e8;
 }
 
-.content2 > i {
+.content2 > i:not(.right-icon) {
     color: #2474e8;
 }
 
-.content3 > i {
+.content3 > i:not(.right-icon) {
     color: #159447;
 }
 
-.content4 > i {
+.content4 > i:not(.right-icon) {
     color: #ed831c;
 }
+
+/* CARD HEADING */
 
 .content1 h2,
 .content2 h2,
@@ -397,240 +402,663 @@ body {
     color: #252540;
 }
 
+/* RIGHT SIDE ICON */
+
+.right-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 65px !important;
+    opacity: 0.12;
+    pointer-events: none;
+}
+
 
 /* ==============================
-   9. TABLE MANAGEMENT
+   8. CUSTOMER FILTER NAVIGATION
+================================= */
+
+.nav2-right {
+    grid-column: 1 / -1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0 0 2px;
+    padding: 14px 18px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* CUSTOMER SEARCH */
+
+.customer-search {
+    width: 230px;
+    height: 42px;
+    padding: 0 14px;
+    border: 1px solid #e3e3ed;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+    color: #55556b;
+    font-size: 13px;
+}
+
+.customer-search:focus {
+    border-color: #7047e8;
+}
+
+/* STATUS DROPDOWN */
+
+.role {
+    width: 170px;
+    min-width: 130px;
+    height: 42px;
+    padding: 0 12px;
+    background: white;
+    border: 1px solid #e3e3ed;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    color: #55556b;
+    cursor: pointer;
+}
+
+.role:focus {
+    border-color: #7047e8;
+}
+
+/* ADD CUSTOMER BUTTON */
+
+.nav2-right button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 40px;
+    padding: 10px 17px;
+    border: 1px solid #7047e8;
+    border-radius: 8px;
+    background: #7047e8;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: auto;
+}
+
+.nav2-right button:hover {
+    background: #5732c5;
+    border-color: #5732c5;
+    transform: translateY(-2px);
+}
+
+.nav2-right button i {
+    font-size: 15px;
+}
+
+
+/* ==============================
+   9. CUSTOMER TABLE CONTAINER
 ================================= */
 
 .content5 {
-    grid-column: span 12;
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
     min-height: 350px;
-    height: auto;
+    background: white;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* CUSTOMER HEADING */
+
+.content5 > .item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.content5 > .item > i {
+    font-size: 23px;
+    color: #7047e8;
+}
+
+.content5 > .item h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #252540;
+    margin: 0;
+}
+
+.order-count {
+    margin-left: auto;
+    font-size: 12px;
+    color: #88889b;
+}
+
+/* HORIZONTAL LINE */
+
+.content5 hr {
+    border: none;
+    height: 1px;
+    background: #eeeef4;
+    margin-bottom: 22px;
+}
+
+
+/* ==============================
+   10. TABLE CONTAINER
+================================= */
+
+.table-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* CUSTOMER TABLE */
+
+.content5 .table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* COLUMN WIDTHS - TOTAL 100% */
+
+.content5 .table th:nth-child(1),
+.content5 .table td:nth-child(1) {
+    width: 4%;
+}
+
+.content5 .table th:nth-child(2),
+.content5 .table td:nth-child(2) {
+    width: 18%;
+}
+
+.content5 .table th:nth-child(3),
+.content5 .table td:nth-child(3) {
+    width: 14%;
+}
+
+.content5 .table th:nth-child(4),
+.content5 .table td:nth-child(4) {
+    width: 13%;
+}
+
+.content5 .table th:nth-child(5),
+.content5 .table td:nth-child(5) {
+    width: 8%;
+}
+
+.content5 .table th:nth-child(6),
+.content5 .table td:nth-child(6) {
+    width: 9%;
+}
+
+.content5 .table th:nth-child(7),
+.content5 .table td:nth-child(7) {
+    width: 10%;
+}
+
+.content5 .table th:nth-child(8),
+.content5 .table td:nth-child(8) {
+    width: 12%;
+}
+
+.content5 .table th:nth-child(9),
+.content5 .table td:nth-child(9) {
+    width: 12%;
+}
+
+
+/* ==============================
+   11. TABLE HEADER
+================================= */
+
+.content5 .table thead {
+    background: #f3efff;
+}
+
+.content5 .table th {
+    padding: 16px 4px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #252540;
+    border-bottom: 1px solid #eeeef4;
+    text-align: center;
+    vertical-align: middle;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==============================
+   12. TABLE BODY
+================================= */
+
+.content5 .table td {
+    padding: 13px 4px;
+    font-size: 12px;
+    color: #55556b;
+    border-bottom: 1px solid #eeeef4;
+    vertical-align: middle;
+    text-align: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.content5 .table tbody tr {
+    transition: 0.3s;
+}
+
+.content5 .table tbody tr:hover {
+    background: #faf9ff;
+}
+
+
+/* ==============================
+   13. CUSTOMER NAME AND AVATAR
+================================= */
+
+.content5 .table td.customer {
+    text-align: left;
+    white-space: nowrap;
+    color: #252540;
+    font-weight: 600;
+    overflow: hidden;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    border-radius: 50%;
+    background: #eee9ff;
+    color: #7047e8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    margin-right: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 2px solid #e2d9ff;
+}
+
+.content5 .table td.customer .customer-name {
+    display: inline-block;
+    vertical-align: middle;
+    max-width: calc(100% - 45px);
+    color: #252540;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* AVATAR COLORS */
+
+.content5 .table tbody tr:nth-child(2) .avatar {
+    background: #e6f2ff;
+    color: #2474e8;
+    border-color: #d3e6ff;
+}
+
+.content5 .table tbody tr:nth-child(3) .avatar {
+    background: #e4f8ed;
+    color: #159447;
+    border-color: #c9efd9;
+}
+
+.content5 .table tbody tr:nth-child(4) .avatar {
+    background: #fff0e7;
+    color: #ed831c;
+    border-color: #ffe0ca;
+}
+
+.content5 .table tbody tr:nth-child(5) .avatar {
+    background: #ffe9ed;
+    color: #e04465;
+    border-color: #ffd3dc;
+}
+
+
+/* ==============================
+   14. CUSTOMER STATUS
+================================= */
+
+.content5 .table .Active,
+.content5 .table .Inactive {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.content5 .table .Active {
+    background: #e7f8e9;
+    color: #159447;
+}
+
+.content5 .table .Inactive {
+    background: #ffe9eb;
+    color: #e04444;
+}
+
+
+/* ==============================
+   15. ACTION BUTTONS
+================================= */
+
+.content5 .table td:last-child {
+    overflow: visible;
+    white-space: nowrap;
+    padding: 10px 2px;
+}
+
+.view-btn,
+.edit-btn,
+.delete-btn {
+    width: 29px;
+    height: 29px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 7px;
+    margin: 0 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-btn {
+    background: #eaf2ff;
+    color: #2474e8;
+}
+
+.view-btn:hover {
+    background: #2474e8;
+    color: white;
+}
+
+.edit-btn {
+    background: #f0ebff;
+    color: #7047e8;
+}
+
+.edit-btn:hover {
+    background: #7047e8;
+    color: white;
+}
+
+.delete-btn {
+    background: #fff0f0;
+    color: #e04444;
+}
+
+.delete-btn:hover {
+    background: #e04444;
+    color: white;
+}
+
+.view-btn i,
+.edit-btn i,
+.delete-btn i {
+    font-size: 12px;
+}
+
+
+/* ==============================
+   16. CUSTOMER OVERVIEW
+================================= */
+
+.content-6 {
+    grid-column: span 10;
+    width: 100%;
+    min-width: 0;
+    min-height: 290px;
+    height: 100%;
     background: white;
     border-radius: 12px;
     padding: 20px;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
 }
 
-.content5 > h2 {
-    font-size: 20px;
+.content-6 h2 {
+    font-size: 18px;
     color: #20203b;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
-.content5 > h2 i {
+.content-6 h2 i {
     color: #7047e8;
     margin-right: 8px;
 }
 
-/* TABLE CONTAINER */
+/* STATUS OVERVIEW */
 
-.table-container {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 12px;
-    width: 100%;
+.status-overview {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
 }
 
-/* INDIVIDUAL TABLE CARD */
+/* DONUT CHART */
 
-.table-card {
-    min-height: 125px;
-    border-radius: 10px;
+.donut-chart {
+    width: 155px;
+    height: 155px;
+    min-width: 155px;
+    border-radius: 50%;
+
+    background: conic-gradient(
+        #f39b45 0% 15.6%,
+        #3687df 15.6% 27.3%,
+        #7047e8 27.3% 72.1%,
+        #39a96b 72.1% 100%
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chart-center {
+    width: 105px;
+    height: 105px;
+    background: white;
+    border-radius: 50%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 7px;
-    text-align: center;
-    padding: 10px 5px;
-    cursor: pointer;
-    transition: 0.3s;
-    border: 1px solid #eee9ff;
 }
 
-.table-card h3 {
-    font-size: 15px;
-    color: #20203b;
-}
-
-.table-card > i {
+.chart-center h3 {
     font-size: 25px;
+    color: #252540;
 }
 
-.table-card h4 {
+.chart-center span {
     font-size: 13px;
-    font-weight: 600;
+    color: #77778b;
 }
 
-/* QR ICON */
+/* STATUS DETAILS */
 
-.table-card .qr-icon {
-    color: #7047e8;
-    font-size: 25px;
-}
-
-/* AVAILABLE TABLE */
-
-.table-card.available {
-    background: #f3f0ff;
-    border-color: #e3dafe;
-}
-
-.table-card.available h4 {
-    color: #7047e8;
-}
-
-/* OCCUPIED TABLE */
-
-.table-card.occupied {
-    background: #fff0ed;
-    border-color: #ffddd3;
-}
-
-.table-card.occupied h4 {
-    color: #e56b45;
-}
-
-/* RESERVED TABLE */
-
-.table-card.reserved {
-    background: #fff7e9;
-    border-color: #f5e5c6;
-}
-
-.table-card.reserved h4 {
-    color: #c58a28;
-}
-
-/* QR BUTTON */
-
-.qr-btn {
-    padding: 6px 10px;
-    border: none;
-    border-radius: 6px;
-    background: #7047e8;
-    color: white;
-    cursor: pointer;
-    font-size: 11px;
-    transition: 0.3s;
-}
-
-.qr-btn i {
-    margin-right: 4px;
-}
-
-.qr-btn:hover {
-    background: #5732c5;
-}
-
-/* TABLE HOVER */
-
-.table-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 4px 12px rgba(112, 71, 232, 0.12);
-}
-.menu li a {
-    text-decoration: none;
-    color: #c5c5dc;
-    font-size: 16px;
-    display: block;
+.status-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
     width: 100%;
 }
 
-/* Hover */
-.menu li:hover a {
-    color: white;
+.status-item {
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 8px;
 }
 
-/* Active menu */
-.menu li.active a {
-    color: white;
+.status-item p {
+    font-size: 12px;
+    color: #55556b;
 }
+
+.status-item strong {
+    font-size: 12px;
+    color: #252540;
+}
+
+.status-item small {
+    font-size: 11px;
+    color: #88889b;
+}
+
+/* STATUS DOTS */
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.pending-dot {
+    background: #f39b45;
+}
+
+.preparing-dot {
+    background: #3687df;
+}
+
+.ready-dot {
+    background: #7047e8;
+}
+
+.completed-dot {
+    background: #39a96b;
+}
+
 
 /* ==============================
-   10. SALES PERFORMANCE
+   17. CUSTOMER GROWTH
 ================================= */
 
-.content6 {
-    grid-column: span 8;
-    min-height: 350px;
+.content-7 {
+    grid-column: span 10;
+    width: 100%;
+    min-width: 0;
+    min-height: 290px;
+    height: 100%;
     background: white;
     border-radius: 12px;
     padding: 20px;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
 }
 
-.content6 h2 {
-    font-size: 20px;
+/* GROWTH HEADER */
+
+.recent-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.recent-header h2 {
+    font-size: 18px;
     color: #20203b;
 }
 
-.content6 h2 i {
+.recent-header h2 i {
     color: #7047e8;
     margin-right: 8px;
 }
 
+/* CUSTOMER GROWTH CHART */
+
+.customer-growth-chart {
+    display: flex;
+    width: 100%;
+    height: 205px;
+    gap: 12px;
+}
+
+.growth-labels {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #55556b;
+    padding-bottom: 24px;
+}
+
+.growth-graph {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    height: 180px;
+}
+
+.growth-grid {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.growth-grid span {
+    display: block;
+    width: 100%;
+    height: 1px;
+    background: #eeeef4;
+}
+
+.growth-graph svg {
+    width: 100%;
+    height: 160px;
+    position: relative;
+    z-index: 2;
+    overflow: visible;
+}
+
+.growth-days {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #55556b;
+}
+
 
 /* ==============================
-   11. THIRD ROW - RECENT ORDERS
+   18. RESPONSIVE DESIGN
 ================================= */
 
-.content7 {
-    grid-column: span 12;
-    min-height: 350px;
-    height: auto;
-    background: white;
-    border-radius: 12px;
-    padding: 20px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
-}
-
-.content7 h2 {
-    font-size: 20px;
-    color: #20203b;
-}
-
-.content7 h2 i {
-    color: #7047e8;
-    margin-right: 8px;
-}
-
-
-/* ==============================
-   12. TOP SELLING DISHES
-================================= */
-
-.content8 {
-    grid-column: span 8;
-    min-height: 350px;
-    height: auto;
-    background: white;
-    border-radius: 12px;
-    padding: 20px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
-}
-
-.content8 h2 {
-    font-size: 20px;
-    color: #20203b;
-}
-
-.content8 h2 i {
-    color: #7047e8;
-    margin-right: 8px;
-}
-
-
-/* ==============================
-   13. RESPONSIVE DESIGN
-================================= */
+/* TABLET */
 
 @media (max-width: 1100px) {
-
-    .table-container {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
 
     .navbar {
         padding: 20px;
@@ -642,5 +1070,287 @@ body {
 
     .nav-right input {
         width: 160px;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .nav2-right {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .role {
+        width: 140px;
+    }
+
+    .content1,
+    .content2,
+    .content3,
+    .content4 {
+        grid-column: span 10;
+    }
+
+    .content-6,
+    .content-7 {
+        grid-column: span 20;
+    }
+}
+
+
+/* SMALL TABLET */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 75px;
+        padding: 20px 10px;
+    }
+
+    .logo {
+        justify-content: center;
+        padding: 5px 0 35px;
+    }
+
+    .logo > div {
+        display: none;
+    }
+
+    .logo i {
+        font-size: 25px;
+    }
+
+    .menu li {
+        justify-content: center;
+        padding: 14px 5px;
+    }
+
+    .menu li a {
+        display: none;
+    }
+
+    .menu li i {
+        width: auto;
+    }
+
+    .logout {
+        justify-content: center;
+    }
+
+    .logout span {
+        display: none;
+    }
+
+    .main-content {
+        width: calc(100% - 75px);
+        margin-left: 75px;
+    }
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .welcome h1 {
+        font-size: 20px;
+    }
+
+    .welcome p {
+        font-size: 11px;
+    }
+
+    .dashboard-content {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .content1,
+    .content2,
+    .content3,
+    .content4 {
+        min-height: 140px;
+        padding: 15px;
+    }
+
+    .content5 {
+        padding: 16px;
+    }
+
+    .content5 > .item h2 {
+        font-size: 18px;
+    }
+
+    .content5 .table th,
+    .content5 .table td {
+        padding: 9px 2px;
+        font-size: 10px;
+    }
+
+    .avatar {
+        width: 27px;
+        height: 27px;
+        min-width: 27px;
+        font-size: 11px;
+    }
+
+    .view-btn,
+    .edit-btn,
+    .delete-btn {
+        width: 24px;
+        height: 26px;
+        margin: 0;
+    }
+
+    .view-btn i,
+    .edit-btn i,
+    .delete-btn i {
+        font-size: 10px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .content1,
+    .content2,
+    .content3,
+    .content4,
+    .content-6,
+    .content-7 {
+        grid-column: span 20;
+    }
+
+    .status-overview {
+        flex-direction: column;
+    }
+
+    .status-details {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        min-height: 85px;
+        padding: 12px;
+    }
+
+    .welcome h1 {
+        font-size: 17px;
+    }
+
+    .welcome p {
+        display: none;
+    }
+
+    .nav-right {
+        gap: 10px;
+    }
+
+    .nav-right input {
+        display: none;
+    }
+
+    .profile-btn h4,
+    .profile-btn span,
+    .profile-btn .arrow {
+        display: none;
+    }
+
+    .profile-btn > .fa-user {
+        width: 35px;
+        height: 35px;
+    }
+
+    .dashboard-content {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .content1 h2,
+    .content2 h2,
+    .content3 h2,
+    .content4 h2 {
+        font-size: 14px;
+    }
+
+    .right-icon {
+        font-size: 45px !important;
+        right: 12px;
+    }
+
+    .nav2-right {
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .customer-search,
+    .role {
+        width: 100%;
+    }
+
+    .nav2-right button {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .content5 {
+        padding: 12px;
+    }
+
+    .content5 > .item {
+        flex-wrap: wrap;
+    }
+
+    .order-count {
+        width: 100%;
+        margin-left: 35px;
+    }
+
+    .status-overview {
+        gap: 25px;
+    }
+
+    .status-details {
+        gap: 15px;
+    }
+
+    .content-6,
+    .content-7 {
+        padding: 16px;
+    }
+
+    .customer-growth-chart {
+        gap: 7px;
+    }
+
+    .growth-days span {
+        font-size: 10px;
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .content1,
+    .content2,
+    .content3,
+    .content4,
+    .content-6,
+    .content-7 {
+        grid-column: span 20;
+    }
+
+    .customer-search,
+    .role,
+    .nav2-right button {
+        width: 100%;
     }
 }

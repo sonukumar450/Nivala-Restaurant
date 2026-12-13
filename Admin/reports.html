@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nivala - Admin Reports</title>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    
+
     <!-- CSS File -->
     <link rel="stylesheet" href="reports.css">
 </head>
+
 <body>
-     <div class="container">
+    <div class="container">
 
         <!-- LEFT SIDEBAR -->
         <aside class="sidebar">
@@ -29,56 +31,56 @@
             </div>
 
             <!-- Sidebar Menu -->
-           <ul class="menu">
+            <ul class="menu">
 
                 <li>
                     <i class="fa-solid fa-house"></i>
-                     <a href="Dashboard.html">Dashboard</a> 
+                    <a href="Dashboard.html">Dashboard</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-table"></i>
-                    <a href="table.html">Tables</a> 
+                    <a href="table.html">Tables</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-book-open"></i>
-                    <a href="menu.html">Menu</a> 
+                    <a href="menu.html">Menu</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-receipt"></i>
-                    <a href="order.html">Orders</a> 
+                    <a href="order.html">Orders</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-fire-burner"></i>
-                     <a href="kitchen.html">Kitchen</a> 
+                    <a href="kitchen.html">Kitchen</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-box"></i>
-                     <a href="inventory.html">Inventory</a> 
+                    <a href="inventory.html">Inventory</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-users"></i>
-                    <a href="staff.html">Staff</a> 
+                    <a href="staff.html">Staff</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-user-group"></i>
-                    <a href="customers.html">Customers</a> 
+                    <a href="customers.html">Customers</a>
                 </li>
 
                 <li class="active">
                     <i class="fa-solid fa-chart-line"></i>
-                    <a href="reports.html">Reports</a> 
+                    <a href="reports.html">Reports</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-gear"></i>
-                    <a href="#">Settings</a>
+                    <a href="setting.html">Settings</a>
                 </li>
 
             </ul>
@@ -176,5 +178,382 @@
                 </div>
 
             </nav>
+
+            <section class="dashboard-content">
+                <div class="content1">
+
+
+                    <i class="fa-solid fa-coins"></i>
+                    <h2>Total Revenue</h2>
+
+                    <i class="fa-solid fa-coins right-icon"></i>
+
+                </div>
+
+
+                <div class="content2">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <h2>Total Orders</h2>
+
+                    <i class="fa-solid fa-cart-shopping right-icon"></i>
+
+                </div>
+
+
+                <div class="content3">
+
+                    <i class="fa-solid fa-tag"></i>
+                    <h2>Avg.Order Value</h2>
+
+                    <i class="fa-solid fa-tag right-icon"></i>
+
+                </div>
+
+
+                <div class="content4">
+
+                    <i class="fa-solid fa-users"></i>
+                    <h2>Total customers</h2>
+
+                    <i class="fa-solid fa-users right-icon"></i>
+
+                </div>
+
+
+                <!-- ==============================
+                     MENU FILTER NAVIGATION
+                =============================== -->
+
+                <div class="nav2-right">
+
+
+
+                    <!-- Categories Dropdown -->
+
+                    <i class="fa-solid fa-calendar-days">
+                        <h3>Date Range:</h3>
+                    </i>
+                    <!-- Order Status Buttons -->
+                    <button class="button active">
+                        <i class="fa-solid fa-calendar-day"></i>
+                        Today
+                    </button>
+
+                    <button class="button">
+                        <i class="fa-solid fa-calendar-week"></i>
+                        This Week
+                    </button>
+
+                    <button class="button">
+                        <i class="fa-solid fa-calendar"></i>
+                        This Month
+                    </button>
+
+                    <button class="button">
+                        <i class="fa-regular fa-calendar"></i>
+                        Custom
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-download"></i>
+                        Export Report
+                    </button>
+
+                </div>
+
+
+                <!-- REVENUE ANALYTICS -->
+                <div class="content6">
+
+                    <div class="content-heading">
+                        <h2>
+                            <i class="fa-solid fa-chart-column"></i>
+                            Revenue Analytics
+                        </h2>
+
+                        <select>
+                            <option>Revenue</option>
+                            <option>Orders</option>
+                        </select>
+                    </div>
+
+                    <div class="revenue-chart">
+
+                        <div class="revenue-labels">
+                            <span>₹30K</span>
+                            <span>₹25K</span>
+                            <span>₹20K</span>
+                            <span>₹15K</span>
+                            <span>₹5K</span>
+                            <span>₹0</span>
+                        </div>
+
+                        <div class="revenue-graph">
+
+                            <div class="chart-grid">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <svg viewBox="0 0 600 200" preserveAspectRatio="none">
+
+                                <defs>
+                                    <linearGradient id="revenueGradient" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#7047e8" stop-opacity="0.25" />
+                                        <stop offset="100%" stop-color="#7047e8" stop-opacity="0" />
+                                    </linearGradient>
+                                </defs>
+
+                                <path d="M10 150 L100 130 L190 105 L280 120 L370 80 L460 80 L550 30 L550 200 L10 200 Z"
+                                    fill="url(#revenueGradient)" />
+
+                                <polyline points="10,150 100,130 190,105 280,120 370,80 460,80 550,30" fill="none"
+                                    stroke="#7047e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+                                <circle cx="10" cy="150" r="4" fill="white" stroke="#7047e8" stroke-width="3" />
+                                <circle cx="100" cy="130" r="4" fill="white" stroke="#7047e8" stroke-width="3" />
+                                <circle cx="190" cy="105" r="4" fill="white" stroke="#7047e8" stroke-width="3" />
+                                <circle cx="280" cy="120" r="4" fill="white" stroke="#7047e8" stroke-width="3" />
+                                <circle cx="370" cy="80" r="4" fill="white" stroke="#7047e8" stroke-width="3" />
+                                <circle cx="460" cy="80" r="4" fill="white" stroke="#7047e8" stroke-width="3" />
+                                <circle cx="550" cy="30" r="4" fill="white" stroke="#7047e8" stroke-width="3" />
+
+                            </svg>
+
+                            <div class="chart-days">
+                                <span>Mon</span>
+                                <span>Tue</span>
+                                <span>Wed</span>
+                                <span>Thu</span>
+                                <span>Fri</span>
+                                <span>Sat</span>
+                                <span>Sun</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ORDERS OVERVIEW -->
+                <div class="content7">
+
+                    <div class="content-heading">
+
+                        <h2>
+                            <i class="fa-solid fa-chart-line"></i>
+                            Orders Overview
+                        </h2>
+
+                        <select>
+                            <option>Orders</option>
+                            <option>Revenue</option>
+                        </select>
+
+                    </div>
+
+                    <div class="orders-chart">
+
+                        <div class="orders-labels">
+                            <span>200</span>
+                            <span>160</span>
+                            <span>120</span>
+                            <span>80</span>
+                            <span>40</span>
+                            <span>0</span>
+                        </div>
+
+                        <div class="orders-graph">
+
+                            <div class="orders-grid">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="bar-chart">
+
+                                <div class="bar-item">
+                                    <div class="bar" style="height: 35%;"></div>
+                                    <span>Mon</span>
+                                </div>
+
+                                <div class="bar-item">
+                                    <div class="bar" style="height: 45%;"></div>
+                                    <span>Tue</span>
+                                </div>
+
+                                <div class="bar-item">
+                                    <div class="bar" style="height: 55%;"></div>
+                                    <span>Wed</span>
+                                </div>
+
+                                <div class="bar-item">
+                                    <div class="bar" style="height: 60%;"></div>
+                                    <span>Thu</span>
+                                </div>
+
+                                <div class="bar-item">
+                                    <div class="bar" style="height: 68%;"></div>
+                                    <span>Fri</span>
+                                </div>
+
+                                <div class="bar-item">
+                                    <div class="bar" style="height: 85%;"></div>
+                                    <span>Sat</span>
+                                </div>
+
+                                <div class="bar-item">
+                                    <div class="bar" style="height: 100%;"></div>
+                                    <span>Sun</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- BEST SELLING ITEMS -->
+                <div class="content8">
+
+                    <h2>
+                        <i class="fa-solid fa-trophy"></i>
+                        Best Selling Items
+                    </h2>
+
+                    <div class="best-selling-table">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Item Name</th>
+                                    <th>Orders</th>
+                                    <th>Revenue</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>1</td>
+                                    <td>Paneer Butter Masala</td>
+                                    <td>124</td>
+                                    <td>₹27,280</td>
+                                </tr>
+
+                                <tr>
+                                    <td>2</td>
+                                    <td>Veg Biryani</td>
+                                    <td>110</td>
+                                    <td>₹19,800</td>
+                                </tr>
+
+                                <tr>
+                                    <td>3</td>
+                                    <td>Dal Tadka</td>
+                                    <td>98</td>
+                                    <td>₹14,700</td>
+                                </tr>
+
+                                <tr>
+                                    <td>4</td>
+                                    <td>Butter Naan</td>
+                                    <td>92</td>
+                                    <td>₹6,440</td>
+                                </tr>
+
+                                <tr>
+                                    <td>5</td>
+                                    <td>Masala Dosa</td>
+                                    <td>76</td>
+                                    <td>₹6,080</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PAYMENT METHOD ANALYSIS -->
+                <div class="content9">
+
+                    <h2>
+                        <i class="fa-solid fa-trophy"></i>
+                        Payment Method Analysis
+                    </h2>
+
+                    <div class="payment-content">
+
+                        <!-- DONUT CHART -->
+
+                        <div class="payment-donut">
+
+                            <div class="donut-center">
+                                <h3>₹1,24,560</h3>
+                                <span>Total Revenue</span>
+                            </div>
+
+                        </div>
+
+                        <!-- PAYMENT LEGEND -->
+
+                        <div class="payment-legend">
+
+                            <div class="payment-item">
+                                <span class="payment-color upi"></span>
+                                <span>UPI</span>
+                                <strong>42.6%</strong>
+                            </div>
+
+                            <div class="payment-item">
+                                <span class="payment-color card"></span>
+                                <span>Card</span>
+                                <strong>28.4%</strong>
+                            </div>
+
+                            <div class="payment-item">
+                                <span class="payment-color cash"></span>
+                                <span>Cash</span>
+                                <strong>20.1%</strong>
+                            </div>
+
+                            <div class="payment-item">
+                                <span class="payment-color wallet"></span>
+                                <span>Wallet</span>
+                                <strong>8.9%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+
+
+            </section>
+        </main>
 </body>
+
 </html>

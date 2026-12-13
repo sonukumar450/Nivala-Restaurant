@@ -1,17 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Nivala - Admin Customers</title>
+
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
     <!-- CSS File -->
     <link rel="stylesheet" href="customers.css">
+
 </head>
+
 <body>
-     <div class="container">
+
+    <div class="container">
 
         <!-- LEFT SIDEBAR -->
         <aside class="sidebar">
@@ -33,52 +40,52 @@
 
                 <li>
                     <i class="fa-solid fa-house"></i>
-                   <a href="Dashboard.html">Dashboard</a> 
+                    <a href="Dashboard.html">Dashboard</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-table"></i>
-                    <a href="table.html">Tables</a> 
+                    <a href="table.html">Tables</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-book-open"></i>
-                    <a href="menu.html">Menu</a> 
+                    <a href="menu.html">Menu</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-receipt"></i>
-                    <a href="order.html">Orders</a> 
+                    <a href="order.html">Orders</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-fire-burner"></i>
-                     <a href="kitchen.html">Kitchen</a> 
+                    <a href="kitchen.html">Kitchen</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-box"></i>
-                     <a href="inventory.html">Inventory</a> 
+                    <a href="inventory.html">Inventory</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-users"></i>
-                    <a href="staff.html">Staff</a> 
+                    <a href="staff.html">Staff</a>
                 </li>
 
                 <li class="active">
                     <i class="fa-solid fa-user-group"></i>
-                    <a href="customers.html">Customers</a> 
+                    <a href="customers.html">Customers</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-chart-line"></i>
-                    <a href="reports.html">Reports</a> 
+                    <a href="reports.html">Reports</a>
                 </li>
 
                 <li>
                     <i class="fa-solid fa-gear"></i>
-                    <a href="#">Settings</a>
+                    <a href="setting.html">Settings</a>
                 </li>
 
             </ul>
@@ -104,9 +111,9 @@
                 <!-- Welcome Section -->
                 <div class="welcome">
 
-                    <h1>Customers</h1>
+                    <h1>Customers Management</h1>
 
-                    <p>Welcome back, Customers 👋</p>
+                    <p>Manage your restaurant customers and their orders. 👥</p>
 
                 </div>
 
@@ -114,7 +121,8 @@
                 <div class="nav-right">
 
                     <!-- Search -->
-                    <input type="text" id="t1" placeholder="Search anything...">
+                    <input type="text" id="t1"
+                        placeholder="Search anything...">
 
                     <!-- Notification -->
                     <i class="fa-regular fa-bell"></i>
@@ -176,5 +184,659 @@
                 </div>
 
             </nav>
+
+
+            <!-- DASHBOARD CONTENT -->
+            <section class="dashboard-content">
+
+                <!-- FIRST ROW - SUMMARY CARDS -->
+
+                <!-- TOTAL CUSTOMERS -->
+                <div class="content1">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <h2>Total Customers</h2>
+
+                    <i class="fa-solid fa-users right-icon"></i>
+
+                </div>
+
+                <!-- NEW CUSTOMERS -->
+                <div class="content2">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    <h2>New Customers</h2>
+
+                    <i class="fa-solid fa-user-plus right-icon"></i>
+
+                </div>
+
+                <!-- ACTIVE CUSTOMERS -->
+                <div class="content3">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                    <h2>Active Customers</h2>
+
+                    <i class="fa-solid fa-user-check right-icon"></i>
+
+                </div>
+
+                <!-- REPEAT CUSTOMERS -->
+                <div class="content4">
+
+                    <i class="fa-solid fa-repeat"></i>
+
+                    <h2>Repeat Customers</h2>
+
+                    <i class="fa-solid fa-repeat right-icon"></i>
+
+                </div>
+
+
+                <!-- CUSTOMER FILTER NAVIGATION -->
+
+                <div class="nav2-right">
+
+                    <!-- Search Customer -->
+                    <input type="text" class="customer-search"
+                        placeholder="Search customers...">
+
+                    <!-- Customer Status Dropdown -->
+                    <select name="status" id="status" class="role">
+
+                        <option value="all">All Status</option>
+
+                        <option value="active">Active</option>
+
+                        <option value="inactive">Inactive</option>
+
+                    </select>
+
+                    <!-- Add Customer Button -->
+                    <button>
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Add Customer
+
+                    </button>
+
+                </div>
+
+
+                <!-- CUSTOMER TABLE -->
+
+                <div class="content5">
+
+                    <!-- Heading -->
+                    <div class="item">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <h2>All Customers</h2>
+
+                        <span class="order-count">
+                            Showing 1–5 of 732 customers
+                        </span>
+
+                    </div>
+
+                    <hr>
+
+                    <!-- Customer Table -->
+                    <div class="table-container">
+
+                        <table class="table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>#</th>
+                                    <th>Customer</th>
+                                    <th>Email</th>
+                                    <th>Mobile</th>
+                                    <th>Total Orders</th>
+                                    <th>Total Spent</th>
+                                    <th>Joined On</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <!-- CUSTOMER 1 -->
+                                <tr>
+
+                                    <td>1</td>
+
+                                    <td class="customer">
+
+                                        <span class="avatar">R</span>
+
+                                        <span class="customer-name">
+                                            Rahul Kumar
+                                        </span>
+
+                                    </td>
+
+                                    <td>rahul@gmail.com</td>
+
+                                    <td>+91 9876543210</td>
+
+                                    <td>12</td>
+
+                                    <td>₹4,560</td>
+
+                                    <td>10 Dec 2026</td>
+
+                                    <td>
+
+                                        <span class="Active">
+
+                                            <i class="fa-solid fa-circle-check"></i>
+
+                                            Active
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- CUSTOMER 2 -->
+                                <tr>
+
+                                    <td>2</td>
+
+                                    <td class="customer">
+
+                                        <span class="avatar">P</span>
+
+                                        <span class="customer-name">
+                                            Priya Singh
+                                        </span>
+
+                                    </td>
+
+                                    <td>priya@gmail.com</td>
+
+                                    <td>+91 8765432109</td>
+
+                                    <td>8</td>
+
+                                    <td>₹2,980</td>
+
+                                    <td>08 Dec 2026</td>
+
+                                    <td>
+
+                                        <span class="Active">
+
+                                            <i class="fa-solid fa-circle-check"></i>
+
+                                            Active
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- CUSTOMER 3 -->
+                                <tr>
+
+                                    <td>3</td>
+
+                                    <td class="customer">
+
+                                        <span class="avatar">A</span>
+
+                                        <span class="customer-name">
+                                            Amit Sharma
+                                        </span>
+
+                                    </td>
+
+                                    <td>amit@gmail.com</td>
+
+                                    <td>+91 7654321098</td>
+
+                                    <td>15</td>
+
+                                    <td>₹5,870</td>
+
+                                    <td>05 Dec 2026</td>
+
+                                    <td>
+
+                                        <span class="Active">
+
+                                            <i class="fa-solid fa-circle-check"></i>
+
+                                            Active
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- CUSTOMER 4 -->
+                                <tr>
+
+                                    <td>4</td>
+
+                                    <td class="customer">
+
+                                        <span class="avatar">S</span>
+
+                                        <span class="customer-name">
+                                            Sneha Verma
+                                        </span>
+
+                                    </td>
+
+                                    <td>sneha@gmail.com</td>
+
+                                    <td>+91 6543210987</td>
+
+                                    <td>6</td>
+
+                                    <td>₹1,920</td>
+
+                                    <td>02 Dec 2026</td>
+
+                                    <td>
+
+                                        <span class="Inactive">
+
+                                            <i class="fa-solid fa-circle-xmark"></i>
+
+                                            Inactive
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- CUSTOMER 5 -->
+                                <tr>
+
+                                    <td>5</td>
+
+                                    <td class="customer">
+
+                                        <span class="avatar">V</span>
+
+                                        <span class="customer-name">
+                                            Vikas Mehta
+                                        </span>
+
+                                    </td>
+
+                                    <td>vikas@gmail.com</td>
+
+                                    <td>+91 9876432100</td>
+
+                                    <td>10</td>
+
+                                    <td>₹3,680</td>
+
+                                    <td>01 Dec 2026</td>
+
+                                    <td>
+
+                                        <span class="Active">
+
+                                            <i class="fa-solid fa-circle-check"></i>
+
+                                            Active
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button class="view-btn">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                        <button class="edit-btn">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="delete-btn">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CUSTOMER OVERVIEW -->
+
+                <div class="content-6">
+
+                    <h2>
+
+                        <i class="fa-solid fa-chart-column"></i>
+
+                        Customer Overview
+
+                    </h2>
+
+                    <div class="status-overview">
+
+                        <!-- DONUT CHART -->
+                        <div class="donut-chart">
+
+                            <div class="chart-center">
+
+                                <h3>732</h3>
+
+                                <span>Customers</span>
+
+                            </div>
+
+                        </div>
+
+                        <!-- CUSTOMER DETAILS -->
+                        <div class="status-details">
+
+                            <div class="status-item">
+
+                                <span class="status-dot pending-dot"></span>
+
+                                <p>Active Customers</p>
+
+                                <strong>618</strong>
+
+                                <small>(84.4%)</small>
+
+                            </div>
+
+                            <div class="status-item">
+
+                                <span class="status-dot preparing-dot"></span>
+
+                                <p>Inactive Customers</p>
+
+                                <strong>114</strong>
+
+                                <small>(15.6%)</small>
+
+                            </div>
+
+                            <div class="status-item">
+
+                                <span class="status-dot ready-dot"></span>
+
+                                <p>New Customers</p>
+
+                                <strong>86</strong>
+
+                                <small>(11.7%)</small>
+
+                            </div>
+
+                            <div class="status-item">
+
+                                <span class="status-dot completed-dot"></span>
+
+                                <p>Repeat Customers</p>
+
+                                <strong>328</strong>
+
+                                <small>(44.8%)</small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CUSTOMER GROWTH -->
+
+                <div class="content-7">
+
+                    <div class="recent-header">
+
+                        <h2>
+
+                            <i class="fa-solid fa-chart-line"></i>
+
+                            Customer Growth
+
+                        </h2>
+
+                    </div>
+
+                    <div class="customer-growth-chart">
+
+                        <!-- GRAPH LABELS -->
+                        <div class="growth-labels">
+
+                            <span>800</span>
+
+                            <span>700</span>
+
+                            <span>600</span>
+
+                            <span>500</span>
+
+                            <span>400</span>
+
+                        </div>
+
+                        <!-- GRAPH -->
+                        <div class="growth-graph">
+
+                            <div class="growth-grid">
+
+                                <span></span>
+
+                                <span></span>
+
+                                <span></span>
+
+                                <span></span>
+
+                                <span></span>
+
+                            </div>
+
+                            <svg viewBox="0 0 600 200"
+                                preserveAspectRatio="none">
+
+                                <defs>
+
+                                    <linearGradient id="growthGradient"
+                                        x1="0" y1="0" x2="0" y2="1">
+
+                                        <stop offset="0%"
+                                            stop-color="#7047e8"
+                                            stop-opacity="0.25" />
+
+                                        <stop offset="100%"
+                                            stop-color="#7047e8"
+                                            stop-opacity="0" />
+
+                                    </linearGradient>
+
+                                </defs>
+
+                                <!-- AREA -->
+                                <path
+                                    d="M10 120 L100 105 L190 120 L280 95 L370 75 L460 65 L550 35 L550 200 L10 200 Z"
+                                    fill="url(#growthGradient)" />
+
+                                <!-- LINE -->
+                                <polyline
+                                    points="10,120 100,105 190,120 280,95 370,75 460,65 550,35"
+                                    fill="none"
+                                    stroke="#7047e8"
+                                    stroke-width="3"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round" />
+
+                                <!-- POINTS -->
+                                <circle cx="10" cy="120" r="4"
+                                    fill="white"
+                                    stroke="#7047e8"
+                                    stroke-width="3" />
+
+                                <circle cx="100" cy="105" r="4"
+                                    fill="white"
+                                    stroke="#7047e8"
+                                    stroke-width="3" />
+
+                                <circle cx="190" cy="120" r="4"
+                                    fill="white"
+                                    stroke="#7047e8"
+                                    stroke-width="3" />
+
+                                <circle cx="280" cy="95" r="4"
+                                    fill="white"
+                                    stroke="#7047e8"
+                                    stroke-width="3" />
+
+                                <circle cx="370" cy="75" r="4"
+                                    fill="white"
+                                    stroke="#7047e8"
+                                    stroke-width="3" />
+
+                                <circle cx="460" cy="65" r="4"
+                                    fill="white"
+                                    stroke="#7047e8"
+                                    stroke-width="3" />
+
+                                <circle cx="550" cy="35" r="4"
+                                    fill="white"
+                                    stroke="#7047e8"
+                                    stroke-width="3" />
+
+                            </svg>
+
+                            <!-- DAYS -->
+                            <div class="growth-days">
+
+                                <span>Mon</span>
+
+                                <span>Tue</span>
+
+                                <span>Wed</span>
+
+                                <span>Thu</span>
+
+                                <span>Fri</span>
+
+                                <span>Sat</span>
+
+                                <span>Sun</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
 </body>
+
 </html>

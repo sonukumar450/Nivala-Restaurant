@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nivala - Settings</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="setting.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+
+            <!-- Logo -->
+            <div class="logo">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <div>
+                    <h2>Nivala</h2>
+                    <span>Restaurant</span>
+                </div>
+
+            </div>
+
+
+            <!-- Sidebar Menu -->
+            <ul class="menu">
+
+                <li>
+                    <i class="fa-solid fa-house"></i>
+                    <a href="Dashboard.html">Dashboard</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-table"></i>
+                    <a href="table.html">Tables</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-book-open"></i>
+                    <a href="menu.html">Menu</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-receipt"></i>
+                    <a href="order.html">Orders</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-fire-burner"></i>
+                    <a href="kitchen.html">Kitchen</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-box"></i>
+                    <a href="inventory.html">Inventory</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-users"></i>
+                    <a href="staff.html">Staff</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-user-group"></i>
+                    <a href="customers.html">Customers</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-chart-line"></i>
+                    <a href="reports.html">Reports</a>
+                </li>
+
+                <li class="active">
+                    <i class="fa-solid fa-gear"></i>
+                    <a href="setting.html">Settings</a>
+                </li>
+
+            </ul>
+
+
+            <!-- Logout -->
+            <div class="logout">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </div>
+
+        </aside>
+
+
+        <!-- RIGHT MAIN CONTENT -->
+        <main class="main-content">
+
+
+            <!-- TOP NAVBAR -->
+            <nav class="navbar">
+
+                <!-- Welcome Section -->
+                <div class="welcome">
+
+                    <h1>
+                        <i class="fa-solid fa-gear"></i>
+                        Settings
+                    </h1>
+
+                    <p>
+                        Manage your restaurant configuration,
+                        preferences and account settings.
+                    </p>
+
+                </div>
+
+
+                <!-- Navbar Right Section -->
+                <div class="nav-right">
+
+                    <!-- Search -->
+                    <input type="text" id="t1" placeholder="Search anything...">
+
+                    <!-- Notification -->
+                    <i class="fa-regular fa-bell"></i>
+
+
+                    <!-- Admin Profile Dropdown -->
+                    <div class="admin-profile">
+
+                        <details>
+
+                            <summary class="profile-btn">
+
+                                <i class="fa-solid fa-user"></i>
+
+                                <div>
+                                    <h4>Admin</h4>
+                                    <span>Restaurant Manager</span>
+                                </div>
+
+                                <i class="fa-solid fa-chevron-down arrow"></i>
+
+                            </summary>
+
+
+                            <!-- Dropdown Menu -->
+                            <div class="profile-dropdown">
+
+                                <a href="#">
+                                    <i class="fa-solid fa-user"></i>
+                                    My Profile
+                                </a>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-user-pen"></i>
+                                    Edit Profile
+                                </a>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-lock"></i>
+                                    Change Password
+                                </a>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-bell"></i>
+                                    Notifications
+                                </a>
+
+                                <hr>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    Logout
+                                </a>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SETTINGS DASHBOARD CONTENT -->
+            <section class="dashboard-content">
+
+                <div class="settings-content">
+
+
+                    <!-- LEFT SETTINGS MENU -->
+                    <div class="settings-menu">
+
+                        <h2>Settings</h2>
+
+
+                        <div class="setting-option active">
+
+                            <div class="setting-icon">
+                                <i class="fa-solid fa-store"></i>
+                            </div>
+
+                            <div>
+                                <h3>General</h3>
+                                <p>Restaurant information</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="setting-option">
+
+                            <div class="setting-icon">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+
+                            <div>
+                                <h3>Restaurant</h3>
+                                <p>Working hours & availability</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="setting-option">
+
+                            <div class="setting-icon">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </div>
+
+                            <div>
+                                <h3>Orders</h3>
+                                <p>Order handling & preparation</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="setting-option">
+
+                            <div class="setting-icon">
+                                <i class="fa-regular fa-credit-card"></i>
+                            </div>
+
+                            <div>
+                                <h3>Payments</h3>
+                                <p>Payment methods & gateway</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="setting-option">
+
+                            <div class="setting-icon">
+                                <i class="fa-regular fa-bell"></i>
+                            </div>
+
+                            <div>
+                                <h3>Notifications</h3>
+                                <p>Email, SMS & order alerts</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="setting-option">
+
+                            <div class="setting-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+
+                            <div>
+                                <h3>Security</h3>
+                                <p>Password & account security</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="setting-option">
+
+                            <div class="setting-icon">
+                                <i class="fa-solid fa-plug"></i>
+                            </div>
+
+                            <div>
+                                <h3>Integrations</h3>
+                                <p>Third-party services (optional)</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- GENERAL SETTINGS FORM -->
+                    <div class="general-settings">
+
+
+                        <!-- Form Heading -->
+                        <div class="form-heading">
+
+                            <div class="heading-icon">
+                                <i class="fa-solid fa-store"></i>
+                            </div>
+
+                            <div>
+                                <h2>General Settings</h2>
+
+                                <p>
+                                    Update basic information about your restaurant.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+
+                        <form id="settingsForm">
+
+
+                            <!-- INPUT FIELDS -->
+                            <div class="form-grid">
+
+
+                                <!-- Restaurant Name -->
+                                <div class="form-group">
+
+                                    <label for="restaurantName">
+                                        Restaurant Name <span>*</span>
+                                    </label>
+
+                                    <div class="input-box">
+
+                                        <i class="fa-solid fa-store"></i>
+
+                                        <input type="text" id="restaurantName" name="restaurantName"
+                                            placeholder="Nivala Restaurant">
+
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <!-- Restaurant Email -->
+                                <div class="form-group">
+
+                                    <label for="email">
+                                        Restaurant Email <span>*</span>
+                                    </label>
+
+                                    <div class="input-box">
+
+                                        <i class="fa-regular fa-envelope"></i>
+
+                                        <input type="email" id="email" name="email" placeholder="nivala@gmail.com">
+
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <!-- Mobile Number -->
+                                <div class="form-group">
+
+                                    <label for="mobile">
+                                        Mobile Number <span>*</span>
+                                    </label>
+
+                                    <div class="input-box">
+
+                                        <i class="fa-solid fa-phone"></i>
+
+                                        <input type="tel" id="mobile" name="mobile" placeholder="+91 98765 43210">
+
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <!-- Website -->
+                                <div class="form-group">
+
+                                    <label for="website">
+                                        Website
+                                    </label>
+
+                                    <div class="input-box">
+
+                                        <i class="fa-solid fa-globe"></i>
+
+                                        <input type="url" id="website" name="website"
+                                            placeholder="https://www.nivala.com">
+
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <!-- Restaurant Address -->
+                                <div class="form-group full-width">
+
+                                    <label for="address">
+                                        Restaurant Address <span>*</span>
+                                    </label>
+
+                                    <div class="input-box textarea-box">
+
+                                        <i class="fa-solid fa-location-dot"></i>
+
+                                        <textarea id="address" name="address"
+                                            placeholder="123, MG Road, Indore, Madhya Pradesh - 452001">
+                                        </textarea>
+
+
+                                    </div>
+
+                                </div>
+
+
+                            </div>
+
+
+
+                            <!-- RESTAURANT LOGO -->
+                            <div class="logo-section">
+
+                                <label>Restaurant Logo</label>
+
+
+                                <div class="logo-upload-area">
+
+
+                                    <!-- Logo Preview -->
+                                    <div class="logo-preview">
+
+                                        <i class="fa-solid fa-utensils"></i>
+
+                                        <h2>Nivala</h2>
+
+                                        <p>Restaurant</p>
+
+                                    </div>
+
+
+
+                                    <!-- Upload Actions -->
+                                    <div class="upload-actions">
+
+                                        <div class="upload-buttons">
+
+
+                                            <label for="logoUpload" class="upload-btn">
+
+                                                <i class="fa-solid fa-upload"></i>
+
+                                                Upload Logo
+
+                                            </label>
+
+
+                                            <input type="file" id="logoUpload" name="logo"
+                                                accept="image/png,image/jpeg">
+
+
+                                            <button type="button" class="remove-btn">
+
+                                                <i class="fa-regular fa-trash-can"></i>
+
+                                                Remove
+
+                                            </button>
+
+                                        </div>
+
+
+                                        <p>
+                                            Recommended size: 300 × 300 px (JPG, PNG)
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- FORM BUTTONS -->
+                            <div class="form-actions">
+
+                                <button type="reset" class="cancel-btn">
+                                    Cancel
+                                </button>
+
+                                <button type="submit" class="save-btn">
+
+                                    <i class="fa-regular fa-floppy-disk"></i>
+
+                                    Save Changes
+
+                                </button>
+
+                            </div>
+
+
+                        </form>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
